@@ -1,0 +1,18 @@
+# Evidências originais NUNCA entram no Git (histórico permanente, limite de tamanho, dados pessoais).
+# Elas ficam no R2 do hub; aqui vai só o manifesto com hashes.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.heic
+*.zip
+*.rar
+*.7z
+*.pdf
+originais/
+ocr/
+*.token
+.env

@@ -1,0 +1,1 @@
+{ "name": "caso-condessa", "private": true, "type": "module", "scripts": { "test": "node --test tests/*.test.js", "validar": "node scripts/validar.js" } }
