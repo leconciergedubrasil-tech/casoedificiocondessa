@@ -18,9 +18,9 @@
 
 6. **Manifesto de 29 arquivos (01, §10; 03, §4) versus inventário de 77 linhas:** o pacote não explica a relação entre os dois. Deve-se dizer que o manifesto é o índice dos arquivos no R2 e o inventário é o acervo local com hash, ou reconciliar os números.
 
-7. **Escopo — avaliação de riscos:** a proposta de 15/09 e a mensagem de 14/09 prometem avaliação preliminar de riscos (criminal, civil e condominial) e recomendações. O Diagnóstico assinado em 30/09 não contém esses itens e declara, em "Limites", que não compreende consultoria jurídica nem parecer. O Termo (06) e a Carta (07) não tratam dessa diferença. Ela deve constar expressamente no Termo, ou o cliente deve ser informado por escrito. **Decisão do consultor.**
+7. **Escopo — avaliação de riscos (tratado na v3.1.3):** incluído registro factual no Termo (06) e na Carta (07). A avaliação de relevância cabe ao advogado. Texto original: a proposta de 15/09 e a mensagem de 14/09 prometem avaliação preliminar de riscos (criminal, civil e condominial) e recomendações. O Diagnóstico assinado em 30/09 não contém esses itens e declara, em "Limites", que não compreende consultoria jurídica nem parecer. O Termo (06) e a Carta (07) não tratam dessa diferença. Ela deve constar expressamente no Termo, ou o cliente deve ser informado por escrito. **Decisão do consultor.**
 
-8. **Contratante (proposta de 15/09):** a proposta indica "Giovanella Huxleer Sociedade Médica Ltda." como prestador, mas o RPA foi emitido à pessoa física e o Diagnóstico assinado é do consultor pessoa física. O pacote não menciona o erro. **Decidir** se o registro entra no Termo.
+8. **Contratante (proposta de 15/09) — informado pelo consultor:** o consultor pediu que o ponto seja tratado como encerrado do lado do contratante; o pagamento e o RPA estão em nome da pessoa física, conforme os documentos. Registro factual mantido, sem conclusão. Texto original: a proposta indica "Giovanella Huxleer Sociedade Médica Ltda." como prestador, mas o RPA foi emitido à pessoa física e o Diagnóstico assinado é do consultor pessoa física. O pacote não menciona o erro. **Decidir** se o registro entra no Termo.
 
 ## B. Interlocução e conflito de interesse (para decisão, não para correção automática)
 
@@ -40,3 +40,7 @@
 - Laudo IML 555577/2025.
 - Edição 2 do BO II2145.
 - Vídeos de 08/09 e 15/09 que estão na plataforma e não foram recebidos.
+
+## E. Ameaças e boletins (incluídos na v3.1.3)
+
+Todos os boletins de ameaça devem constar do acervo, independentemente da função da pessoa ameaçada (síndico, administração, porteiro, zelador ou morador). Boletins identificados no acervo: Fabrício (IE7451), Severino (II2145), Leandro (II3218), Myrella (MZ0204), Wesley (MY5731), Yuri (NL8944), Amaury (NK8488).
