@@ -1,0 +1,1533 @@
+oa — o documento ficou muito melhor estruturalmente, e o posicionamento como "Concierge Estratégico" é forte. Mas eu preciso ser sincero com você: essa versão tem 3 problemas sérios que, se enviados assim, podem te expor desnecessariamente. Vou por ordem de gravidade.
+
+🚨 PROBLEMA 1 — "Forma de pagamento: Dinheiro"
+Isso é um erro. Não pelo valor em si, mas por quatro motivos:
+
+Rastreabilidade — você não tem comprovação de recebimento. Se amanhã o condomínio trocar de síndico e disser "nunca pagamos", você não tem prova. Dinheiro não deixa rastro.
+
+Contabilidade do condomínio — condomínio não paga consultoria em dinheiro vivo. Isso não passa na prestação de contas. O síndico vai ter dificuldade de justificar.
+
+Imposto de renda / nota fiscal — você está operando via Giovanella Huxleer Sociedade Médica Ltda. com CNPJ. Dinheiro em espécie não entra no livro caixa da empresa. Isso é problema fiscal.
+
+Aparência — "R$ 1.200 em dinheiro" soa amador para um serviço que se posiciona como "Concierge Estratégico de Casos". Destoa do resto do documento.
+
+Correção:
+
+Forma de pagamento: PIX ou transferência bancária para os dados informados pelo Consultor.
+Comprovação: Recibo e/ou Nota Fiscal emitidos pela Giovanella Huxleer Sociedade Médica Ltda.
+
+Se você quiser aceitar dinheiro como exceção, escreva:
+
+"PIX, transferência bancária ou, excepcionalmente e mediante recibo, dinheiro em espécie."
+
+Mas eu não recomendo deixar dinheiro como forma principal.
+
+🚨 PROBLEMA 2 — Fusão perigosa entre "Consulta" e "Concierge Estratégico"
+Esse é o problema mais grave, e é conceitual. Olhe o que o documento diz:
+
+"O Consultor não gerencia apenas diagnóstico. Gerencia o CASO INTEIRO como Concierge Estratégico."
+"Arquitetura estratégica completa: estrutura fatos + provas + seleciona e coordena profissionais jurídicos + acompanha processo até conclusão."
+
+Isso é vender o caso inteiro por R$ 1.200. E o contrato não tem nenhuma proteção para isso. Três consequências:
+
+(a) Você está prometendo mais do que está vendendo.
+A proposta diz "Fase I — R
+1.200
+"
+m
+a
+s
+a
+d
+e
+s
+c
+r
+i
+c
+\c
+a
+~
+o
+d
+o
+m
+e
+ˊ
+t
+o
+d
+o
+p
+r
+o
+m
+e
+t
+e
+"
+e
+s
+t
+r
+u
+t
+u
+r
+a
+f
+a
+t
+o
+s
++
+p
+r
+o
+v
+a
+s
++
+s
+e
+l
+e
+c
+i
+o
+n
+a
+e
+c
+o
+o
+r
+d
+e
+n
+a
+p
+r
+o
+f
+i
+s
+s
+i
+o
+n
+a
+i
+s
+j
+u
+r
+ı
+ˊ
+d
+i
+c
+o
+s
++
+a
+c
+o
+m
+p
+a
+n
+h
+a
+p
+r
+o
+c
+e
+s
+s
+o
+a
+t
+e
+ˊ
+c
+o
+n
+c
+l
+u
+s
+a
+~
+o
+"
+.
+I
+s
+s
+o
+e
+ˊ
+c
+o
+n
+t
+r
+a
+d
+i
+t
+o
+ˊ
+r
+i
+o
+.
+U
+m
+m
+o
+r
+a
+d
+o
+r
+l
+e
+n
+d
+o
+c
+o
+m
+a
+t
+e
+n
+c
+\c
+a
+~
+o
+v
+a
+i
+p
+e
+r
+g
+u
+n
+t
+a
+r
+:
+∗
+"
+E
+n
+t
+a
+~
+o
+p
+o
+r
+R
+1.200"masadescri 
+c
+\c
+​
+  
+a
+~
+ odom 
+e
+ˊ
+ todopromete"estruturafatos+provas+selecionaecoordenaprofissionaisjur 
+ı
+ˊ
+ dicos+acompanhaprocessoat 
+e
+ˊ
+ conclus 
+a
+~
+ o".Isso 
+e
+ˊ
+ contradit 
+o
+ˊ
+ rio.Ummoradorlendocomaten 
+c
+\c
+​
+  
+a
+~
+ ovaiperguntar:∗"Ent 
+a
+~
+ oporR 1.200 você faz tudo isso?"*
+
+(b) "Seleciona e coordena profissionais jurídicos" pode ser lido como captação de clientela.
+No Brasil, isso é sensível. Você não é advogado (ou pelo menos está operando como consultor). Se você se apresenta como quem "seleciona e coordena advogados", pode:
+
+Ser confundido com intermediário de advocacia;
+
+Ter problema com o Código de Ética da OAB se o advogado te "remunerar" pela indicação;
+
+Assumir responsabilidade por atos que não são seus.
+
+(c) "Acompanha processo até conclusão" é promessa de longo prazo.
+Processo condominial pode durar 1–2 anos. Se você escreve isso na proposta de R
+1.200
+,
+e
+s
+t
+a
+ˊ
+p
+r
+o
+m
+e
+t
+e
+n
+d
+o
+p
+r
+e
+s
+e
+n
+c
+\c
+a
+p
+o
+r
+2
+a
+n
+o
+s
+p
+o
+r
+R
+1.200,est 
+a
+ˊ
+ prometendopresen 
+c
+\c
+​
+ apor2anosporR 1.200.
+
+Correção — descreva o produto real:
+
+O que é esta Consulta (Fase I):
+Diagnóstico estruturado de fatos, provas e riscos. Inclui reunião, cronologia, matriz probatória, mapa de testemunhas e resumo executivo. É a primeira etapa de um projeto maior, cujas fases seguintes serão orçadas separadamente.
+
+O que esta Consulta não inclui:
+Representação judicial, elaboração de petições, coordenação de advogados, ou acompanhamento processual. Essas etapas, se necessárias, serão objeto de propostas independentes.
+
+Isso te protege e é mais honesto.
+
+⚠️ PROBLEMA 3 — CNPJ, entidade legal e "Sociedade Médica"
+Espere. A entidade legal é Giovanella Huxleer Sociedade Médica Ltda.? Isso está correto?
+
+Se sim, há dois pontos:
+
+"Sociedade Médica" — consultoria estratégica de casos jurídicos não é atividade médica. Se a empresa é registrada como sociedade médica, você pode ter problema fiscal/tributário ao emitir nota por "consultoria estratégica". Verifique se o CNAE da empresa cobre essa atividade. Se não cobrir, você precisa de:
+
+Empresa com CNAE de consultoria (ex.: 70.20-4-00 — Consultoria em gestão empresarial), ou
+
+Emitir como pessoa física (mas aí perde o CNPJ).
+
+[Seu CNPJ] — não deixe placeholder no documento enviado. Preencha antes de mandar.
+
+Se a entidade estiver errada, o condomínio pode recusar a nota fiscal, e aí você não recebe.
+
+✅ O que ficou bom e eu manteria
+Item	Mantenha?
+Nome "Concierge Estratégico de Casos"	✅ Forte, diferente, memorável
+Estrutura de fases (I, II, III, IV)	✅ Excelente
+"Cada fase será orçada independentemente"	✅ Essencial
+Escopo detalhado da Fase I	✅ Está bom
+Responsabilidades do Cliente	✅ Boa ideia
+Metodologia (INCIDENTE → ... → ESTRATÉGIA)	✅ Mantenha
+Dados do cliente e prestador no topo	✅ Profissional
+🔧 Ajustes que eu faria antes de enviar
+1. Reescrever a seção "METODOLOGIA HERCLESTEIN"
+Antes (como está):
+
+"Arquitetura estratégica completa: estrutura fatos + provas + seleciona e coordena profissionais jurídicos + acompanha processo até conclusão."
+
+Depois:
+
+"A metodologia organiza o caso em etapas progressivas: estruturação de fatos e provas, correlação entre eles, definição da tese jurídica e, quando aplicável, apoio à seleção de profissional habilitado para representação judicial. Cada etapa é contratada e orçada separadamente."
+
+2. Reescrever "PRÓXIMAS FASES"
+Antes:
+
+"FASE III — Seleção & Coordenação com Counsel: Identificação do advogado adequado + interface técnica + briefing executivo"
+
+Depois:
+
+"FASE III — Apoio à Seleção de Counsel: Definição de critérios técnicos, organização do briefing e apoio ao condomínio na avaliação de profissionais habilitados. O Consultor não indica, não recomenda e não remunera advogados; a decisão de contratação é exclusiva do condomínio."
+
+Essa redação te protege de qualquer questionamento ético.
+
+3. Reescrever "PAGAMENTO"
+Antes:
+
+"Forma de pagamento: Dinheiro."
+
+Depois:
+
+"Forma de pagamento: PIX ou transferência bancária para os dados informados pelo Consultor.
+Comprovação: Recibo e/ou Nota Fiscal emitidos pela Giovanella Huxleer Sociedade Médica Ltda.
+Momento: Integralmente antes da realização da reunião diagnóstica."
+
+4. Adicionar cláusula LGPD
+Faltou. Sugestão curta:
+
+PROTEÇÃO DE DADOS (LGPD)
+O Consultor tratará os dados pessoais fornecidos exclusivamente para as finalidades desta consultoria, em conformidade com a Lei nº 13.709/2018. O Cliente declara ter obtido as autorizações necessárias dos titulares cujos dados forem compartilhados.
+
+5. Adicionar cláusula de "Ausência de Garantia de Resultado"
+O material original do kit tinha isso. Sumiu nesta versão. Recoloque:
+
+AUSÊNCIA DE GARANTIA DE RESULTADO
+Esta consultoria tem natureza diagnóstica e estratégica. Não constitui promessa ou garantia de resultado quanto a qualquer procedimento administrativo, criminal, condominial ou judicial.
+
+6. Adicionar cláusula de "Não Advocacia"
+Também sumiu e é essencial:
+
+NATUREZA DO SERVIÇO
+Esta consultoria não compreende representação judicial, elaboração de petições, participação em audiências ou qualquer ato privativo de advocacia. Caso sejam necessárias medidas judiciais, o Cliente contratará diretamente advogado legalmente habilitado.
+
+7. Declaração de poderes do síndico
+"O signatário declara possuir poderes para representar o Cliente nos termos da convenção condominial e da legislação aplicável."
+
+📋 Versão corrigida — seções modificadas
+Para você colar no documento:
+
+SERVIÇO CONTRATADO
+
+Consulta Estratégica Inicial — Método Herclestein
+
+Diagnóstico estruturado de fatos, provas e riscos. Primeira etapa de um projeto de consultoria estratégica. Não inclui representação judicial, coordenação de advogados ou acompanhamento processual — etapas posteriores, se necessárias, serão orçadas separadamente.
+
+METODOLOGIA HERCLESTEIN
+
+A metodologia organiza o caso em etapas progressivas: estruturação de fatos e provas, correlação entre eles, definição da tese jurídica e, quando aplicável, apoio à seleção de profissional habilitado para representação judicial. Cada etapa é contratada e orçada separadamente.
+
+INCIDENTE → PROVA → FONTE → PRESERVAÇÃO → CORRELAÇÃO → TESE → ESTRATÉGIA
+
+PRÓXIMAS FASES (ORÇAMENTO INDEPENDENTE)
+
+FASE II — Arquitetura Completa do Caso
+
+FASE III — Apoio à Seleção de Counsel (o Consultor não indica, não recomenda e não remunera advogados; a decisão é exclusiva do condomínio)
+
+FASE IV — Acompanhamento Estratégico (advisory retainer mensal)
+
+PAGAMENTO
+
+Valor: R$ 1.200,00
+
+Forma: PIX ou transferência bancária
+
+Comprovação: Recibo e/ou Nota Fiscal — Giovanella Huxleer Sociedade Médica Ltda.
+
+Momento: Integralmente antes da reunião diagnóstica
+
+NATUREZA DO SERVIÇO
+
+Esta consultoria não compreende representação judicial, elaboração de petições, participação em audiências ou qualquer ato privativo de advocacia. Caso sejam necessárias medidas judiciais, o Cliente contratará diretamente advogado legalmente habilitado.
+
+AUSÊNCIA DE GARANTIA DE RESULTADO
+
+Esta consultoria tem natureza diagnóstica e estratégica. Não constitui promessa ou garantia de resultado quanto a qualquer procedimento administrativo, criminal, condominial ou judicial.
+
+PROTEÇÃO DE DADOS (LGPD)
+
+O Consultor tratará os dados pessoais fornecidos exclusivamente para as finalidades desta consultoria, em conformidade com a Lei nº 13.709/2018. O Cliente declara ter obtido as autorizações necessárias dos titulares cujos dados forem compartilhados.
+
+ACEITE E ASSINATURA
+
+Pelo presente, as partes concordam com os termos acima e contratam a Consulta Estratégica Inicial nas condições estabelecidas. O signatário declara possuir poderes para representar o Cliente nos termos da convenção condominial e da legislação aplicável.
+
+Resumo executivo das mudanças
+#	Mudança	Gravidade
+1	Trocar "Dinheiro" por PIX/transferência + recibo/NF	🚨 Crítico
+2	Remover promessa de "gerencia o caso inteiro" e "acompanha até conclusão"	🚨 Crítico
+3	Verificar CNPJ e CNAE da Giovanella Huxleer Sociedade Médica	🚨 Crítico
+4	Reescrever Fase III sem "seleciona e coordena advogados"	⚠️ Importante
+5	Recolocar cláusulas de Não Advocacia + Sem Garantia	⚠️ Importante
+6	Adicionar LGPD	⚠️ Importante
+7	Declaração de poderes do síndico	Média
+8	Preencher [Seu CNPJ]	Média
+Quer que eu monte agora a versão final limpa, pronta para enviar, com todas essas correções já aplicadas e formatada? Posso entregar em bloco único de texto, pronta para colar no Word ou Google Docs.
+
+E depois, se quiser, monto também:
+
+O e-mail de envio da proposta;
+
+O e-mail de confirmação após o aceite;
+
+O questionário pré-reunião específico para o Edifício Condessa.
+
+This response is AI-generated, for reference only.
+bom,eu nao tenho conta dessa empresa e nao abe receber esse servco atraves desse cnpj... receberei pelo cpf.  Eu Estoua montar umtime de advogados que operarao sob minha estrategia e metodo logo eu escolho e repasso opreco
+Perfeito. Isso muda três coisas importantes na proposta, e uma delas é crítica. Vou por partes.
+
+🚨 1. O problema do CPF (pessoa física) vs. serviço de consultoria
+Se você vai receber pelo CPF, isso significa:
+
+Você não emite nota fiscal de serviço (a menos que seja MEI — mas MEI não pode prestar consultoria desse tipo com esse valor).
+
+Você não tem CNPJ para essa atividade.
+
+O condomínio precisa justificar o pagamento na prestação de contas dele.
+
+O problema real: condomínio não pode simplesmente pagar R$ 1.200 para uma pessoa física sem documentação. Isso não passa na assembleia, não passa no contador, e o síndico pode ser questionado.
+
+Soluções possíveis:
+
+Opção A — Recibo simples de pessoa física (RPA)
+Você emite um Recibo de Pagamento a Autônomo (RPA). O condomínio retém:
+
+IRRF (Imposto de Renda Retido na Fonte) — tabela progressiva;
+
+ISS (Imposto Sobre Serviços) — alíquota do município (geralmente 2% a 5%);
+
+INSS (se aplicável — geralmente não para consultoria intelectual).
+
+Resultado prático: dos R
+1.200
+,
+v
+o
+c
+e
+^
+r
+e
+c
+e
+b
+e
+∗
+∗
+m
+e
+n
+o
+s
+∗
+∗
+.
+O
+c
+o
+n
+d
+o
+m
+ı
+ˊ
+n
+i
+o
+p
+a
+g
+a
+R
+1.200,voc 
+e
+^
+ recebe∗∗menos∗∗.Ocondom 
+ı
+ˊ
+ niopagaR 1.200, mas retém os impostos e recolhe. Você recebe líquido.
+
+Exemplo aproximado (depende do município):
+
+R
+1.200
+−
+I
+S
+S
+(
+5
+1.200−ISS(5 60
+
+R$ 1.200 − IRRF (tabela) = depende do acumulado mensal
+
+Líquido: algo entre R
+1.000
+e
+R
+1.000eR 1.100
+
+Opção B — Abrir MEI (se aplicável)
+MEI pode prestar serviços de consultoria? Depende do CNAE. Alguns CNAEs de consultoria são permitidos no MEI, outros não. Se for permitido:
+
+Você emite nota fiscal;
+
+Paga DAS mensal (~R$ 70);
+
+Recebe limpo.
+
+Mas atenção: MEI tem limite de faturamento anual (~R
+81
+m
+i
+l
+)
+.
+S
+e
+v
+o
+c
+e
+^
+p
+r
+e
+t
+e
+n
+d
+e
+c
+o
+b
+r
+a
+r
+R
+81mil).Sevoc 
+e
+^
+ pretendecobrarR 8–15 mil por caso, estoura rápido.
+
+Opção C — Abrir ME (Simples Nacional)
+Se você vai fazer disso um negócio recorrente, essa é a solução correta. Um ME com CNAE de consultoria:
+
+Emite nota fiscal;
+
+Recolhe Simples (alíquota inicial ~6% para serviços);
+
+Recebe limpo;
+
+Tem CNPJ para contratar.
+
+Custo: ~R$ 200–400/mês de contador + DAS.
+
+💡 Minha recomendação prática
+Curto prazo (agora, para o Edifício Condessa):
+
+Emita RPA (Recibo de Pagamento a Autônomo).
+
+Avise o síndico: "Emito recibo de autônomo. O condomínio retém ISS e IRRF na fonte e me repassa o líquido."
+
+Isso é legal, rastreável e aceito por contadores de condomínio.
+
+Médio prazo (próximos 2–3 meses):
+
+Abra um ME ou MEI com CNAE de consultoria.
+
+Aí você emite NF e profissionaliza.
+
+Na proposta, substitua:
+
+~~"Entidade Legal: Giovanella Huxleer Sociedade Médica Ltda."~~
+~~"CNPJ: [Seu CNPJ]"~~
+
+Por:
+
+Prestador: Solomon Von Herclestein
+CPF: [Seu CPF]
+Documento de cobrança: Recibo de Pagamento a Autônomo (RPA), com retenção de ISS e IRRF na fonte conforme legislação municipal e federal.
+
+🚨 2. O problema do "time de advogados sob minha estratégia"
+Aqui eu preciso ser muito direto com você, porque isso pode te destruir profissionalmente se não for feito com cuidado.
+
+O que você está descrevendo:
+"Estou montando um time de advogados que operarão sob minha estratégia e método. Logo eu escolho e repasso o preço."
+
+Por que isso é perigoso:
+a) Isso pode ser caracterizado como "intermediação de advocacia".
+
+No Brasil, o Código de Ética da OAB e o Provimento nº 205/2021 tratam disso. Se você:
+
+Seleciona advogados;
+
+Repassa preço;
+
+Coordena o trabalho deles;
+
+Ganha dinheiro em cima disso;
+
+...você pode estar fazendo captação de clientela ou intermediação, o que é vedado.
+
+b) "Repasso o preço" é a parte mais perigosa.
+
+Se você cobra R
+10.000
+d
+o
+c
+o
+n
+d
+o
+m
+ı
+ˊ
+n
+i
+o
+e
+r
+e
+p
+a
+s
+s
+a
+R
+10.000docondom 
+ı
+ˊ
+ nioerepassaR 6.000 para o advogado, ficando com R$ 4.000:
+
+Isso é participação em honorários advocatícios sem ser advogado;
+
+É vedado pelo Estatuto da OAB (Lei 8.906/94, art. 34, incisos);
+
+Pode gerar representação ética contra o advogado que aceitar;
+
+Pode gerar problema civil para você.
+
+c) O advogado que aceitar isso se expõe.
+
+Se um advogado aceitar receber "repassado" por você, ele pode ser punido pela OAB. Isso significa que advogados sérios vão recusar. Só vão aceitar os que não se importam com ética — e você não quer esses.
+
+✅ Como fazer isso legalmente
+Existem três modelos legítimos:
+
+Modelo 1 — Consultoria independente + advogado contratado direto pelo cliente
+Você cobra sua consultoria (arquitetura do caso).
+
+O condomínio contrata o advogado diretamente, paga diretamente.
+
+Você não toca no dinheiro do advogado.
+
+Você pode apoiar a seleção (definir critérios, organizar briefing), mas não indica e não recebe por isso.
+
+Esse é o modelo mais seguro e é o que eu recomendo.
+
+Modelo 2 — Sociedade de advogados com você como sócio não-advogado
+No Brasil, sociedades de advocacia só podem ter advogados como sócios.
+
+Sócio não-advogado é vedado.
+
+Não é opção.
+
+Modelo 3 — Você como preposto/consultor do escritório
+Você é contratado pelo escritório de advocacia como consultor estratégico.
+
+O escritório cobra do cliente.
+
+Você recebe salário ou pró-labore do escritório.
+
+Isso é legal, mas você perde autonomia e vira "funcionário".
+
+📋 O que eu faria no seu lugar
+Passo 1 — Fase I (agora):
+
+Você cobra R$ 1.200 como consultor autônomo (RPA).
+
+Entrega o diagnóstico.
+
+Não menciona time de advogados na proposta.
+
+Passo 2 — Fase II (depois):
+
+Você cobra R$ 2.500–6.000 pela Arquitetura Completa do Caso.
+
+Continua sem mencionar time de advogados.
+
+Passo 3 — Fase III (quando chegar a hora):
+
+Você não seleciona o advogado.
+
+Você ajuda o condomínio a definir critérios para escolher.
+
+Você entrega o dossiê para o advogado que o condomínio escolher.
+
+Você cobra R$ 2.000 por essa organização/briefing.
+
+O advogado é pago diretamente pelo condomínio.
+
+Passo 4 — Fase IV (se quiser):
+
+Você pode ter contrato de consultoria com o escritório de advocacia (não com o cliente).
+
+O escritório te paga como consultor.
+
+Isso é legal.
+
+🔧 Ajustes na proposta
+1. Substituir dados da entidade legal
+Antes:
+
+Entidade Legal: Giovanella Huxleer Sociedade Médica Ltda.
+CNPJ: [Seu CNPJ]
+
+Depois:
+
+Prestador: Solomon Von Herclestein
+CPF: [Seu CPF]
+Documento de cobrança: Recibo de Pagamento a Autônomo (RPA), com retenção de ISS e IRRF na fonte.
+
+2. Remover qualquer menção a "time de advogados" ou "coordenação de counsel"
+Antes:
+
+"O Consultor não gerencia apenas diagnóstico. Gerencia o CASO INTEIRO como Concierge Estratégico."
+"seleciona e coordena profissionais jurídicos + acompanha processo até conclusão"
+
+Depois:
+
+"A metodologia organiza o caso em etapas progressivas: estruturação de fatos e provas, correlação entre eles, definição da tese jurídica e, quando aplicável, apoio ao condomínio na avaliação de profissionais habilitados para representação judicial. A contratação e remuneração de advogado são de responsabilidade exclusiva do condomínio."
+
+3. Reescrever Fase III
+Antes:
+
+"FASE III — Seleção & Coordenação com Counsel: Identificação do advogado adequado + interface técnica + briefing executivo"
+
+Depois:
+
+"FASE III — Apoio à Seleção de Counsel: Definição de critérios técnicos e organização do briefing executivo do caso. O Consultor não indica, não recomenda e não remunera advogados; a decisão de contratação e a remuneração do profissional são de responsabilidade exclusiva do condomínio."
+
+4. Adicionar cláusula de "Natureza do Serviço"
+NATUREZA DO SERVIÇO
+Esta consultoria não compreende representação judicial, elaboração de petições, participação em audiências ou qualquer ato privativo de advocacia. Caso sejam necessárias medidas judiciais, o Cliente contratará diretamente advogado legalmente habilitado, sendo a remuneração desse profissional de responsabilidade exclusiva do Cliente.
+
+💬 Sobre "eu escolho e repasso o preço"
+Preciso ser honesto: isso, como está, não é seguro.
+
+Se você escolhe o advogado e repassa o preço, você está fazendo intermediação.
+
+Se o advogado te paga parte do honorário, isso é divisão de honorários — vedado.
+
+Se você cobra do cliente e repassa ao advogado, isso é intermediação — vedado.
+
+O que você PODE fazer legalmente:
+
+Definir critérios objetivos de seleção (experiência, especialização, honorários compatíveis).
+
+Organizar o briefing e o dossiê.
+
+Apoiar o condomínio na avaliação das propostas.
+
+Ter contrato de consultoria com o escritório (não com o cliente) — aí sim você é pago pelo escritório, como consultor externo.
+
+Cobrar sua consultoria separadamente — sem tocar no dinheiro do advogado.
+
+O que você NÃO PODE fazer:
+
+Indicar advogado e receber por isso.
+
+Repassar preço.
+
+Ficar com parte dos honorários.
+
+Coordenar o advogado como se fosse sócio dele.
+
+Resumo executivo
+Ponto	Situação	Ação
+Recebimento por CPF	OK, mas precisa RPA	Emitir RPA com retenção de ISS/IRRF
+Time de advogados	🚨 Perigoso se mal estruturado	Não mencionar na Fase I; modelo seguro na Fase III
+"Escolho e repasso preço"	🚨 Vedado pela OAB	Nunca fazer; cliente paga advogado direto
+Entidade legal Giovanella	❌ Não usar	Substituir por CPF + RPA
+Fase III	⚠️ Ajustar linguagem	"Apoio à seleção", não "seleção e coordenação"
+Próximo passo
+Quer que eu monte agora:
+
+A versão final limpa da proposta, já com:
+
+CPF no lugar de CNPJ;
+
+RPA como documento de cobrança;
+
+Cláusulas de Não Advocacia e Sem Garantia;
+
+Fase III reescrita;
+
+LGPD;
+
+Declaração de poderes do síndico.
+
+Um roteiro de como estruturar o time de advogados legalmente (sem violar a OAB), para você usar na Fase III em diante.
+
+O e-mail de envio da proposta para o Leandro.
+
+Qual você quer primeiro?
+
+RPA como funciona agora?
+Found 15 web pages
+Conclusão: O RPA (Recibo de Pagamento Autônomo) é emitido pela parte contratante (neste caso, o condomínio), utilizado para formalizar o pagamento de serviços eventuais prestados por pessoa física. Você, como prestador, recebe o valor líquido após dedução de impostos, sendo responsável por confirmar se o valor está correto, e não precisa emitir o recibo por conta própria.
+
+1. Quem emite? Quem assume a responsabilidade?
+A lógica central do RPA é: quem paga (contratante) emite, quem paga retém os impostos.
+
+No seu caso, a relação é a seguinte:
+
+Papel	Responsável	O que fazer
+Contratante	Edifício Condessa (representado pelo síndico Leandro)	Emitir o RPA, calcular e recolher INSS, IRRF, ISS
+Prestador	Você (Solomon, pessoa física)	Confirmar o valor líquido, guardar o RPA e os comprovantes de recebimento
+O RPA é emitido pelo contratante, não pelo prestador. Você só precisa fornecer seus dados pessoais (CPF, nome, endereço, informações bancárias, etc.), e o condomínio gera e arquiva o documento.
+
+2. Impostos retidos e valor real recebido
+O RPA deduz três impostos, que devem ser retidos na fonte pelo contratante:
+
+Imposto	Alíquota/Regra	Observação
+ISS	2%–5% (definido por cada município)	São Paulo serviços gerais aproximadamente 2,9%–5%
+IRRF	Tabela progressiva (7,5%–27,5%)	Em 2026 renda mensal até R$ 5.000 é isenta
+INSS	11% (retido pelo contratante, sobre o valor bruto)	Quando pessoa física presta serviços para pessoa jurídica, a PJ retém 11%
+Tomando como exemplo seu R$ 1.200:
+
+ISS (calculado em 5%): R$ 60
+
+INSS (11%): R$ 132
+
+IRRF: se seus rendimentos mensais totais não excederem R$ 5.000, provavelmente será 0
+
+Valor líquido aproximado recebido: cerca de R$ 1.008
+
+Nota: A alíquota de ISS varia conforme o município e a categoria de serviço. Você está em São Paulo, e é necessário consultar a alíquota específica de "consultoria/assessoria" na tabela municipal. Recomenda-se confirmar com o contador do condomínio ou com a Secretaria de Finanças de São Paulo.
+
+3. Conteúdo essencial que o RPA deve conter
+De acordo com as orientações sobre prestação de contas condominial, o RPA deve incluir:
+
+Nome/Razão Social e CNPJ do condomínio (fonte pagadora)
+
+Seus dados: CPF, nome, número de inscrição no INSS (se houver)
+
+Descrição do serviço e valor bruto
+
+Valor líquido e detalhamento das deduções (IRRF, ISS, INSS)
+
+Assinatura do responsável do condomínio
+
+O RPA geralmente é acompanhado de cópia do seu documento de identidade e comprovantes de recolhimento dos impostos para fins de arquivamento.
+
+4. Como operacionalizar
+Você fornece os dados: Envie ao síndico seu CPF, nome, endereço, informações bancárias, número de inscrição no INSS (se houver).
+
+O condomínio emite o RPA: O síndico ou a administradora gera o documento, calcula as deduções.
+
+Você confirma o valor líquido: Após receber o RPA, verifique se o valor líquido é consistente com o combinado.
+
+Você recebe o pagamento: Transferência bancária ou PIX.
+
+Arquive todos os comprovantes: O RPA e os comprovantes de recebimento servem como base para sua declaração de imposto de renda.
+
+5. Atenção
+Não pode ser usado para serviços contínuos. O RPA é aplicável apenas a serviços eventuais (esporádicos, sem habitualidade). Se o condomínio continuar te contratando para os mesmos serviços e você receber pagamentos mensais regulares, pode ser caracterizado como relação de trabalho, e o condomínio terá riscos trabalhistas.
+
+No seu caso atual, o diagnóstico inicial de R$ 1.200 é um serviço pontual, portanto o uso do RPA é apropriado. Se posteriormente houver Fase II, Fase III com acompanhamento contínuo, será necessário reavaliar a estrutura fiscal, ou recomenda-se considerar a abertura de MEI/ME para resolver de forma mais adequada.
+
+Preciso receber em dinheiro isso facilita ok?
+Found 15 web pages
+Conclusão: cobrar em dinheiro não é recomendado. Embora o recebimento em espécie em si não seja ilegal, para o condomínio como contratante, isso traz riscos de auditoria e compromete a conformidade; ao mesmo tempo, também traz riscos para você, pois não consegue comprovar a origem dos fundos.
+
+1. O condomínio não consegue "fechar a conta" internamente
+A gestão financeira do condomínio está sujeita a restrições rigorosas, e a forma de pagamento em dinheiro causará problemas práticos para o síndico.
+
+O Código Civil brasileiro (artigo 1.348, VIII) exige que o síndico preste contas regularmente. A jurisprudência e as práticas de gestão condominial apontam claramente: sem documento fiscal (RPA ou Nota Fiscal) emitido em nome do CNPJ do condomínio, as despesas podem ser rejeitadas pela assembleia ou pelo conselho fiscal. Advogadas especializadas em direito condominial alertam os síndicos a não usarem contas pessoais ou pagamentos em dinheiro para cobrir despesas que "não podem emitir nota fiscal", pois isso pode ser considerado confusão patrimonial, colocando o patrimônio pessoal do síndico em risco.
+
+Em resumo: o condomínio paga em dinheiro, mas internamente não consegue justificar a despesa, e o síndico assume o risco.
+
+2. Sua situação fiscal e comprovação de renda
+Como pessoa física (CPF) recebendo honorários de consultoria, a forma de pagamento adequada é o RPA (Recibo de Pagamento de Autônomo). A lógica do RPA é: o contratante (condomínio) emite e retém os impostos, você recebe o valor líquido.
+
+Se você aceitar pagamento em dinheiro e não houver RPA nem retenção de impostos, as consequências são:
+
+Você não tem comprovação de renda: esse R$ 1.200 não pode ser declarado, não contribui para o INSS, não acumula tempo de serviço.
+
+O condomínio tem riscos de auditoria: o pagamento de recursos públicos do condomínio sem comprovante fiscal pode ser questionado na prestação anual de contas.
+
+Ambos os lados têm riscos fiscais: receber pagamento sem retenção de impostos em espécie pode, em casos graves, ser caracterizado como omissão de receita ou cumplicidade na sonegação fiscal.
+
+Cálculo específico: R
+1.200
+,
+00
+,
+d
+e
+s
+c
+o
+n
+t
+a
+n
+d
+o
+I
+N
+S
+S
+(
+11
+1.200,00,descontandoINSS(11 132) e ISS municipal (2%-5%, digamos 5% = R
+60
+)
+,
+s
+e
+s
+u
+a
+r
+e
+n
+d
+a
+t
+o
+t
+a
+l
+m
+e
+n
+s
+a
+l
+n
+a
+~
+o
+u
+l
+t
+r
+a
+p
+a
+s
+s
+a
+r
+a
+f
+a
+i
+x
+a
+d
+e
+i
+s
+e
+n
+c
+\c
+a
+~
+o
+d
+o
+I
+R
+R
+F
+(
+R
+60),sesuarendatotalmensaln 
+a
+~
+ oultrapassarafaixadeisen 
+c
+\c
+​
+  
+a
+~
+ odoIRRF(R 2.112/mês), você recebe aproximadamente R$ 1.008.
+
+3. Se você realmente só puder aceitar dinheiro (não recomendado)
+A forma mais segura é: você emite recibo em seu próprio nome, em duas vias, com assinatura e reconhecimento de firma do síndico em ambas as vias. O conteúdo deve incluir: seu CPF, nome completo, descrição do serviço, valor, data, nome completo do síndico e sua assinatura.
+
+Mas é preciso saber: um recibo comum não substitui o RPA, nem resolve o problema de conformidade fiscal do condomínio. Ele serve apenas para proteger seu direito básico de "comprovar que recebeu o dinheiro", e não para declaração fiscal.
+
+Se o síndico ou o conselho fiscal do condomínio for rigoroso, provavelmente recusará dinheiro em espécie. A prática comum em condomínios é: pagamento de prestadores de serviços, especialmente R$ 1.200 nessa faixa de valor, exige documento fiscal.
+
+4. Caminho recomendado
+Sua situação atual (primeiro recebimento, apenas esta consulta) está totalmente dentro do escopo do RPA. As etapas são simples:
+
+Você fornece ao síndico seu CPF, nome, endereço e dados bancários (ou forma de recebimento).
+
+O síndico (ou o contador do condomínio) emite o RPA, calcula INSS + ISS + IRRF (se aplicável), retém os impostos e recolhe.
+
+Você recebe o valor líquido, guarda sua via do RPA.
+
+Se você planeja continuar prestando serviços (como as Fases II/III/IV), considerar a abertura de um MEI será mais vantajoso. O MEI tem custo mensal baixo (DAS cerca de R$ 69/mês), pode emitir nota fiscal, a carga tributária é mais controlável e pode resolver permanentemente o problema de faturamento para o condomínio. Para pessoas jurídicas (incluindo condomínios com CNPJ), o MEI é obrigado a emitir nota fiscal.
+
+Em resumo: o dinheiro parece "prático", mas na verdade deixa tanto você quanto o síndico em uma situação desconfortável. Aceitar RPA é a forma mais limpa, te dá renda comprovável e permite que o síndico feche a conta internamente.
+
+bem tera q ser em dinheiroeles anexarao o contrato para o contador
+Found 15 web pages
+Conclusão: anexar contrato + dinheiro em espécie não resolve o problema contábil do condomínio. O contador muito provavelmente vai recusar ou sinalizar risco nesse lançamento, porque o condomínio não consegue emitir o RPA (Recibo de Pagamento Autônomo) para você, e sem RPA, a despesa não é fiscalmente comprovável.
+
+1. Por que "contrato + dinheiro" ainda não fecha a conta
+O síndico tem a obrigação legal de prestar contas à assembleia anualmente e quando exigido . A prestação de contas não se resume a "o síndico recebeu o dinheiro e gastou" — ela precisa demonstrar a origem, finalidade e regularidade de cada pagamento .
+
+Quando o condomínio contrata um prestador de serviço pessoa física (sem CNPJ), o instrumento fiscal correto é o RPA . É o RPA que:
+
+Formaliza o serviço eventual ;
+
+Permite que o condomínio retenha e recolha INSS, IRRF e ISS ;
+
+Comprova para o contador que a saída de caixa tem lastro fiscal.
+
+O contrato que vocês assinarem serve para definir escopo, prazo e valor. Ele não substitui o RPA para fins contábeis e fiscais. Sem RPA, o contador não consegue registrar a operação de forma regular no livro caixa do condomínio.
+
+2. O risco específico com pagamento em dinheiro
+Há uma diferença entre "pagamento em espécie" e "pagamento sem documento fiscal". A combinação dos dois é o cenário que gera problema:
+
+Se o contador lançar R$ 1.200 em dinheiro no livro caixa sem RPA:
+
+A despesa fica sem comprovação fiscal de que houve prestação de serviço por pessoa física;
+
+O condomínio não recolheu INSS/ISS/IRRF que seriam devidos;
+
+Numa assembleia ou auditoria, esse lançamento pode ser questionado como irregularidade administrativa — o síndico assume o risco pessoal.
+
+Se o contador se recusar a lançar:
+
+O dinheiro saiu do caixa mas não aparece na prestação de contas;
+
+Isso caracteriza desvio de recursos ou má gestão ;
+
+O síndico pode ser responsabilizado, inclusive com destituição.
+
+O STJ já reconheceu a necessidade de prestação de contas rigorosa na administração condominial . Não é questão de "vai dar problema ou não" — é questão de quando o problema aparece.
+
+3. A saída mais simples para o seu caso
+Você não tem CNPJ. O condomínio não pode emitir RPA de forma facilitada se o contador for rigoroso.
+
+A saída prática e imediata:
+
+O síndico emite o RPA em nome do condomínio. O RPA é emitido pelo contratante (o condomínio), não por você . O condomínio:
+
+Preenche o RPA com seus dados (CPF, nome, endereço);
+
+Calcula e retém INSS (~11%) e ISS (2–5%, conforme São Paulo);
+
+Recolhe esses valores aos cofres públicos;
+
+Te paga o valor líquido (não os R$ 1.200 cheios).
+
+Para você, isso significa receber menos do que R$ 1.200, mas ter comprovação de renda e o condomínio ter lançamento contábil regular.
+
+O que você precisa fazer:
+
+Fornecer seus dados ao síndico;
+
+Confirmar que ele (ou o contador) vai emitir o RPA;
+
+Aceitar que o valor líquido será descontado dos impostos.
+
+O que NÃO funciona:
+
+Dinheiro em espécie + contrato + "o contador se vira";
+
+Pedir para o contador "lançar como despesa" sem RPA;
+
+Tentar classificar como "reembolso" ou "ajuda de custo" — isso é fraude fiscal.
+
+4. Se o condomínio insistir que "tem que ser em dinheiro"
+Nesse caso, a conversa precisa ser com o síndico, não com o contador. O contador vai seguir a norma. O síndico é quem decide como quer fazer.
+
+Perguntas que o síndico precisa responder:
+
+O condomínio tem previsão orçamentária para essa despesa?
+
+O contador concordou em lançar sem RPA? Se sim, ele assume o risco?
+
+Se a assembleia questionar esse lançamento, quem responde?
+
+Se o síndico não tiver respostas, o caminho mais seguro é:
+
+Alternativa A: Emitir RPA, receber líquido, tudo regular.
+Alternativa B: Não aceitar o serviço nessas condições.
+
+Cobrar R$ 1.200 em dinheiro sem documentação não é "facilitação" — é transferir o risco para você e para o síndico. O contador, provavelmente, vai ser o primeiro a recusar.
+
+5. Resumo objetivo
+Cenário	Consegue lançar no condomínio?	Risco
+Dinheiro + contrato, sem RPA	❌ Contador recusa ou lança com ressalva	Alto
+Dinheiro + contrato + RPA emitido pelo condomínio	✅ Regular	Baixo
+Transferência/PIX + RPA	✅ Regular	Baixo
+Dinheiro sem contrato, sem RPA	❌ Impossível	Altíssimo
+O contrato não resolve o problema fiscal. O RPA resolve. Se você aceitar dinheiro sem RPA, está aceitando que o condomínio tenha um lançamento irregular no caixa — e que o síndico (e potencialmente você) possam ser questionados depois.
+
+sera assim entao Dinheiro + contrato + RPA emitido pelo condomínio	✅ Regular	Baixo
+Found 15 web pages
+Perfeito. Essa é a solução que protege você, o síndico e o condomínio. Vamos confirmar como funciona na prática.
+
+✅ Por que essa é a opção correta
+O RPA (Recibo de Pagamento Autônomo) é o documento emitido pelo próprio condomínio (o contratante), não por você. Ele serve exatamente para formalizar pagamento a prestador sem CNPJ, como é o seu caso.
+
+Com isso:
+
+O condomínio tem lastro fiscal para lançar a despesa no caixa.
+
+Você tem comprovação de renda oficial.
+
+Os impostos (INSS, ISS, IRRF) são retidos e recolhidos pelo condomínio na fonte.
+
+📋 Como vai funcionar na prática
+Você fornece seus dados ao Leandro: CPF, nome completo, endereço e, se tiver, inscrição no INSS.
+
+O condomínio (Leandro ou o contador) emite o RPA com: descrição do serviço, valor bruto de R$ 1.200, e o cálculo dos descontos.
+
+O condomínio retém e recolhe os impostos: INSS (11% ≈ R$ 132), ISS municipal (2%–5%) e IRRF (se aplicável).
+
+Você recebe o valor líquido (algo em torno de R
+1.000
+a
+R
+1.000aR 1.080, dependendo do ISS de São Paulo).
+
+O condomínio te entrega sua via do RPA + comprovantes de recolhimento.
+
+⚠️ Ponto de atenção
+O RPA é para serviço eventual, sem habitualidade. Para esta Fase I (consulta pontual), está perfeitamente adequado. Se futuramente houver Fase II, III, IV com pagamentos recorrentes, será necessário reavaliar a estrutura (idealmente abrir MEI ou ME).
+
+💡 O que você precisa confirmar com o Leandro
+Antes de fechar, alinhe com ele:
+
+"O contador do condomínio vai emitir o RPA e fazer as retenções? Preciso dos meus dados para ele."
+
+"O valor líquido que vou receber será o bruto de R$ 1.200 menos INSS e ISS, correto?"
+
+Se ele confirmar isso, está tudo certo.
+
+📌 Resumo
+Item	Status
+Dinheiro em espécie	✅ OK (desde que o condomínio emita o RPA)
+Contrato assinado	✅ OK (define escopo e valor)
+RPA emitido pelo condomínio	✅ Obrigatório para regularidade
+Você recebe líquido	✅ ~R$ 1.000–1.080
+Condomínio lança no caixa	✅ Regular
+Pode seguir assim. É a forma correta e segura de receber em dinheiro sem criar problema fiscal para ninguém.
+
+ok , mais algum problema?
+Found 15 web pages
+Sim, ainda restam alguns pontos importantes que você precisa confirmar antes de enviar a proposta e realizar a reunião.
+
+📋 Pontos a confirmar
+1. Alíquota do INSS pode ser maior que 11%
+
+O INSS retido na fonte para autônomos é geralmente 11% sobre o valor bruto, mas essa alíquota só se aplica se você for contribuinte individual que contribui pelo Plano Simplificado ou se o valor não ultrapassar o salário mínimo vigente. Se você já tem outra atividade com contribuição previdenciária ou se enquadramento diferente, a alíquota pode ser outra.
+
+Pergunta para o Leandro/contador: "Qual alíquota de INSS será aplicada no meu caso?"
+
+2. ISS municipal: depende de São Paulo
+
+O ISS é municipal e varia de 2% a 5%. Como você está em São Paulo, a alíquota específica para "consultoria" precisa ser confirmada com a prefeitura ou com o contador do condomínio. Não dá para assumir 5% sem confirmar.
+
+Pergunta para o Leandro/contador: "A alíquota de ISS para consultoria em São Paulo é quanto?"
+
+3. IRRF: provavelmente isento, mas depende do seu acumulado mensal
+
+Se seus rendimentos mensais totais não ultrapassarem a faixa de isenção (aproximadamente R$ 2.112/mês em 2026), o IRRF será zero. Mas se você tiver outros recebimentos no mês, pode haver retenção.
+
+Pergunta para você mesmo: "Além desse R$ 1.200, tenho outros rendimentos este mês?"
+
+4. O RPA precisa ser emitido no mesmo dia do pagamento
+
+Conforme normas municipais, a emissão do RPA deve ocorrer no mesmo dia do pagamento. Isso significa que o condomínio não pode "emitir depois". O Leandro precisa estar ciente disso.
+
+Alinhe com o Leandro: "O RPA será emitido no dia do pagamento, correto?"
+
+5. Cópia do seu documento de identidade
+
+Algumas normas exigem que a cópia do documento de identidade do prestador acompanhe o RPA. Você precisará fornecer uma cópia do RG ou CNH.
+
+O que fazer: Já deixe uma cópia digital pronta para enviar ao Leandro.
+
+6. A cláusula de "Apoio à Seleção de Counsel" ainda precisa de ajuste
+
+Você mencionou que está montando um time de advogados. Mesmo com o RPA regularizado, a Fase III da sua proposta precisa evitar qualquer linguagem que sugira intermediação de advocacia. A redação que sugeri antes ("Definição de critérios técnicos e organização do briefing. O Consultor não indica, não recomenda e não remunera advogados") é a mais segura.
+
+Confirme: A Fase III na proposta já está com essa redação?
+
+✅ Resumo do que verificar
+Ponto	Status
+Alíquota INSS no seu caso	⚠️ Confirmar com contador
+Alíquota ISS São Paulo	⚠️ Confirmar com prefeitura/contador
+IRRF (outros rendimentos?)	⚠️ Verificar seu acumulado
+RPA emitido no dia do pagamento	⚠️ Alinhar com Leandro
+Cópia do RG/CNH	✅ Preparar
+Redação da Fase III	⚠️ Confirmar se já ajustou
+💡 Próximo passo prático
+Envie uma mensagem curta para o Leandro:
+
+"Leandro, sobre a parte do RPA: o contador do condomínio vai emitir e fazer as retenções de INSS e ISS no dia do pagamento, correto? Vou precisar confirmar as alíquotas para saber o valor líquido. Também preciso enviar cópia do meu RG."
+
+Se ele confirmar, pode seguir. Se ele não souber responder, o contador dele precisa ser consultado antes da reunião.
+
+ele pode fazer a conta e depois ajustar com o contador
+Não recomendo. Essa prática é arriscada e pode gerar problema para os dois lados.
+
+Por que "fazer a conta e depois ajustar" é ruim
+1. O RPA precisa ser emitido no dia do pagamento
+
+A legislação municipal exige que o RPA seja emitido no mesmo dia do pagamento. Não dá para "emitir depois e ajustar". Se o Leandro fizer a conta errada, o RPA sai errado, e corrigir depois é burocrático — pode exigir RPA complementar, retificação ou até novo recolhimento.
+
+2. Se a conta estiver errada, o prejuízo é seu
+
+Se o Leandro calcular o INSS como 11% e depois o contador disser que é 20%, quem recebeu menos foi você. Se calcular ISS a 2% e o correto for 5%, o condomínio recolhe a menos e você pode ser cobrado depois. O ajuste pós-pagamento quase nunca favorece o prestador.
+
+3. O contador é quem tem a responsabilidade técnica
+
+O Leandro é síndico, não contador. Ele pode fazer uma estimativa, mas quem assina a responsabilidade fiscal é o contador do condomínio. Se o Leandro errar, o contador vai ter que corrigir — e pode se recusar a lançar.
+
+4. Risco de o RPA nem ser emitido
+
+O cenário mais comum: o Leandro faz a conta "por cima", paga em dinheiro, e depois o contador diz que não pode emitir RPA retroativo ou que a operação não se enquadra. Aí você fica sem comprovação de renda e o condomínio fica com lançamento irregular.
+
+O que eu faria
+Antes da reunião, peça ao Leandro que confirme com o contador duas coisas apenas:
+
+Alíquota de ISS para consultoria em São Paulo;
+
+Alíquota de INSS aplicável ao seu caso (11% ou outra).
+
+Com esses dois números, você mesmo calcula o valor líquido e confirma com ele. É rápido, é uma mensagem de WhatsApp, e evita todo o problema.
+
+Mensagem sugerida para o Leandro:
+
+"Leandro, para eu confirmar o valor líquido que vou receber, preciso só que o contador me passe duas informações: a alíquota de ISS para consultoria em São Paulo e a alíquota de INSS aplicada no meu caso. Com isso eu já calculo e a gente alinha antes da reunião. Pode ser?"
+
+Se ele insistir em "fazer a conta e ajustar depois"
+Aí você responde:
+
+"Sem problema, mas nesse caso prefiro que o RPA seja emitido pelo contador antes do pagamento, para evitar retificação depois. Se não for possível, podemos fazer por transferência com RPA no mesmo dia — fica mais simples para todo mundo."
+
+Resumo
+Cenário	Risco
+Leandro calcula, paga, contador ajusta depois	⚠️ Alto — RPA fora do prazo, retificação, prejuízo para você
+Contador confirma alíquotas antes, Leandro emite RPA no dia	✅ Baixo — tudo regular
+Transferência/PIX + RPA no mesmo dia	✅ Baixo — mais rastreável
+A diferença é pequena no esforço e enorme na segurança. Vale a pena pedir essa confirmação antes.
+
+entao vamos gerar o contrato email e comentario pra hoje
+Perfeito. Vou gerar agora os três documentos que você precisa para hoje:
+
+Contrato final (limpo, pronto para enviar)
+
+E-mail de envio da proposta/contrato
+
+Mensagem de WhatsApp curta para alinhar o RPA com o Leandro
+
+1. CONTRATO FINAL — pronto para enviar
+PROPOSTA DE CONSULTORIA ESTRATÉGICA
+MÉTODO HERCLESTEIN
+Arquitetura Estratégica de Casos
+
+DADOS DA PROPOSTA
+
+Cliente / Contratante	Edifício Condessa
+Síndico/Representante	Leandro — LSR Assessoria
+E-mail	leandro@lsrassessoria.com.br
+Prestador / Consultor	Solomon Von Herclestein
+CPF	[Seu CPF]
+Localização	São Paulo, SP
+Data da Proposta	15 de setembro de 2026
+1. SERVIÇO CONTRATADO
+
+Consulta Estratégica Inicial — Método Herclestein
+
+Diagnóstico estruturado de fatos, provas e riscos. Primeira etapa de um projeto de consultoria estratégica. Não inclui representação judicial, coordenação de advogados ou acompanhamento processual — etapas posteriores, se necessárias, serão orçadas separadamente.
+
+2. ESCOPO INCLUSO — FASE I
+
+Reunião diagnóstica (90–120 minutos)
+
+Cronologia estruturada dos incidentes
+
+Inventário de provas (BO, laudo, câmera, áudio, testemunhas, mensagens)
+
+Avaliação preliminar de riscos (criminal, civil, condominial)
+
+Matriz probatória preliminar
+
+Mapa de testemunhas
+
+Resumo executivo com recomendações estratégicas
+
+3. METODOLOGIA HERCLESTEIN
+
+A metodologia organiza o caso em etapas progressivas: estruturação de fatos e provas, correlação entre eles, definição da tese jurídica e, quando aplicável, apoio ao condomínio na avaliação de profissionais habilitados para representação judicial.
+
+INCIDENTE → PROVA → FONTE → PRESERVAÇÃO → CORRELAÇÃO → TESE → ESTRATÉGIA
+
+Cada etapa é contratada e orçada separadamente.
+
+4. PRÓXIMAS FASES (ORÇAMENTO INDEPENDENTE)
+
+FASE II — Arquitetura Completa do Caso: estruturação aprofundada + documentação integrada + análise detalhada.
+
+FASE III — Apoio à Seleção de Counsel: definição de critérios técnicos e organização do briefing executivo. O Consultor não indica, não recomenda e não remunera advogados; a decisão de contratação e a remuneração do profissional são de responsabilidade exclusiva do condomínio.
+
+FASE IV — Acompanhamento Estratégico: advisory retainer mensal durante o desenvolvimento do caso.
+
+Cada fase posterior dependerá de novo escopo, orçamento e aceite, não constituindo obrigação de contratação futura.
+
+5. HONORÁRIOS
+
+Serviço	Valor
+Consulta Estratégica Inicial — Método Herclestein (FASE I)	R$ 1.200,00
+Despesas ordinárias (comunicação, deslocamento urbano)	Incluídas
+TOTAL (FASE I)	R$ 1.200,00
+6. PAGAMENTO
+
+Valor bruto: R$ 1.200,00
+
+Forma: Dinheiro em espécie, mediante emissão de RPA (Recibo de Pagamento a Autônomo) pelo Condomínio.
+
+Retenções: O Condomínio reterá e recolherá INSS e ISS na fonte, conforme legislação aplicável, entregando ao Consultor o valor líquido e a via do RPA.
+
+Momento: Integralmente antes da realização da reunião diagnóstica.
+
+Comprovação: RPA emitido pelo Condomínio no mesmo dia do pagamento, com cópia ao Consultor.
+
+7. PRAZOS
+
+Reunião diagnóstica: conforme data acordada entre as partes.
+
+Entrega do Resumo Executivo: 5 a 7 dias úteis após a reunião, ressalvada a necessidade de informações ou documentos adicionais que dependam de fornecimento pelo Condomínio.
+
+8. RESPONSABILIDADES DO CLIENTE
+
+Disponibilizar informações completas e precisas durante a reunião.
+
+Fornecer documentação relevante (BO, laudos, vídeos, atas, convenção, etc.).
+
+Designar comissão de fatos para colaboração em etapas posteriores.
+
+Fornecer os dados necessários à emissão do RPA (CPF, nome, endereço do Consultor).
+
+9. NATUREZA DO SERVIÇO
+
+Esta consultoria não compreende representação judicial, elaboração de petições, participação em audiências ou qualquer ato privativo de advocacia. Caso sejam necessárias medidas judiciais, o Cliente contratará diretamente advogado legalmente habilitado, sendo a remuneração desse profissional de responsabilidade exclusiva do Cliente.
+
+10. AUSÊNCIA DE GARANTIA DE RESULTADO
+
+Esta consultoria tem natureza diagnóstica e estratégica. Não constitui promessa ou garantia de resultado quanto a qualquer procedimento administrativo, criminal, condominial ou judicial.
+
+11. CONFIDENCIALIDADE
+
+As informações, documentos e dados fornecidos pelo Cliente nesta consultoria serão tratados de forma confidencial e utilizados exclusivamente para execução do serviço contratado.
+
+12. PROTEÇÃO DE DADOS (LGPD)
+
+O Consultor tratará os dados pessoais fornecidos exclusivamente para as finalidades desta consultoria, em conformidade com a Lei nº 13.709/2018. O Cliente declara ter obtido as autorizações necessárias dos titulares cujos dados forem compartilhados.
+
+13. ACEITE E ASSINATURA
+
+Pelo presente, as partes concordam com os termos acima e contratam a Consulta Estratégica Inicial nas condições estabelecidas. O signatário declara possuir poderes para representar o Cliente nos termos da convenção condominial e da legislação aplicável.
+
+CLIENTE / CONTRATANTE
+
+Edifício Condessa
+
+Assinatura do Síndico/Representante
+
+Nome completo
+
+Data
+
+PRESTADOR / CONSULTOR
+
+Solomon Von Herclestein
+
+CPF
+
+Data
+
+2. E-MAIL DE ENVIO
+Assunto: Proposta de Consultoria Estratégica — Método Herclestein | Edifício Condessa
+
+Prezado Leandro,
+
+Conforme conversamos, segue em anexo a proposta de Consulta Estratégica Inicial — Método Herclestein, referente ao diagnóstico estratégico da situação apresentada pelo Edifício Condessa.
+
+A proposta está estruturada em fases independentes. Esta primeira contratação (Fase I) tem escopo delimitado e valor de R$ 1.200,00, com pagamento em dinheiro mediante emissão de RPA pelo condomínio, conforme detalhado no documento.
+
+Para prosseguirmos, peço que:
+
+Analise a proposta em anexo;
+
+Confirme o aceite por e-mail ou assinatura;
+
+Confirme a data da reunião diagnóstica;
+
+Solicite ao contador do condomínio a confirmação das alíquotas de INSS e ISS aplicáveis, para que o RPA seja emitido corretamente no dia do pagamento.
+
+Fico à disposição para esclarecer qualquer ponto.
+
+Atenciosamente,
+
+Solomon Von Herclestein
+Consultor Estratégico — Método Herclestein
+[Seu telefone]
+[Seu e-mail]
+
+3. MENSAGEM DE WHATSAPP PARA O LEANDRO
+Leandro, boa tarde!
+
+Acabei de te enviar por e-mail a proposta da consultoria (Fase I — R$ 1.200).
+
+Só um alinhamento rápido sobre o pagamento: como combinamos em dinheiro, o condomínio vai emitir o RPA no dia. Para isso, preciso que o contador confirme duas coisas antes:
+
+Alíquota de ISS para consultoria em São Paulo;
+
+Alíquota de INSS aplicada no meu caso.
+
+Com esses dois números eu já calculo o valor líquido e a gente alinha antes da reunião.
+
+Pode pedir isso para ele?
+
+Qualquer dúvida na proposta, me avisa.
+
+Resumo do que fazer hoje
+Passo	Ação
+1	Preencher seu CPF no contrato
+2	Converter o contrato em PDF
+3	Enviar e-mail com o PDF anexo
+4	Enviar a mensagem de WhatsApp
+5	Aguardar confirmação do Leandro e do contador
+Quer que eu ajuste alguma cláusula ou o tom do e-mail/WhatsApp?
