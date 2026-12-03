@@ -7,6 +7,7 @@ Cronologia consolidada do caso, com cada fato ligado ao arquivo de origem.
 - `cronologia.md`: eventos em ordem, com data, fonte, status, contradições e lacunas. Gerado a partir de `dados-verificados.json` (raiz).
 - `conversas-ia-transcricao/`: transcrição integral das conversas com IA (não são fonte).
 - `analise-verificacao-fontes.md`: análise de verificação de fontes, integral (relatório forense, repositório privado).
+- `pagamentos.md`: valores e pagamentos citados nos documentos e conversas (repositório privado).
 - `documentos-faltantes.md`: lista do que não chegou e do que precisa de conferência.
 - `inventario-fontes.csv`: os 77 registros do índice recebido (67 arquivos únicos e 10 duplicatas). Para cada um: hash SHA-256, natureza da fonte e situação (`recebido_hash_conferido`, `nao_recebido` ou `duplicata_nao_copiada`).
 
