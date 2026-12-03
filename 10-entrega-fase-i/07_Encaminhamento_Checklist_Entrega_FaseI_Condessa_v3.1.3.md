@@ -44,7 +44,7 @@ Solomon Von Herclestein
 
 ☐ Não enviar senhas no mesmo e-mail dos documentos.
 
-☐ Confirmar que a versão 3.1.1 foi preservada como histórico e não sobrescrita.
+☐ Versão 3.1.1: não localizada no repositório na conferência de 03/12/2026. Localizar no histórico ou retirar a menção (ver errata, item 5).
 
 ☐ Registrar destinatários, data, anexos e forma de disponibilização.
 
