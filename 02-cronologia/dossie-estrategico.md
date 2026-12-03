@@ -1,6 +1,6 @@
 # Dossiê Estratégico do Caso — Edifício Condessa de São Joaquim
 
-**Destinatário:** advogado do condomínio. **Data-base:** 03/12/2026. **Natureza:** factual e documental. Não é parecer jurídico.
+**Destinatário:** advogado do condomínio. **Data-base:** 03/12/2026. **Versão:** 2 (revisão de consistência de 03/12/2026). **Natureza:** factual e documental. Não é parecer jurídico.
 **Repositório:** privado. Dados pessoais de terceiros estão sujeitos à LGPD e ao compromisso de confidencialidade.
 
 ## Índice
@@ -42,7 +42,7 @@
 - **Advogado:** Felipe Amirati Cangueiro (OAB/SP 370484), presente nos termos de 02/06/2026.
 - **Cliente:** Condomínio Edifício Condessa de São Joaquim. Síndico: Severino Pinheiro Gama. Administração: LSR Assessoria (Leandro da Silva Rosa).
 - **Regra de dados:** Cada evento cita a fonte. 'relato' é declaração de pessoa; 'documento' é peça oficial ou condominial. Nada aqui é parecer jurídico.
-- **Prazo alerta:** Decadência da representação de Severino: seis meses a partir de 01/06/2026. Tratar 30/11/2026 como limite seguro. Validar com o advogado.
+- **Prazo alerta:** Decadência da representação de Severino: seis meses a partir de 01/06/2026. Limite adotado no levantamento: 30/11/2026, já transcorrido na data-base. Não há representação localizada nos documentos recebidos; a ausência no acervo não comprova que o ato não ocorreu. Verificação imediata pelo advogado.
 
 ## 3. Partes e envolvidos
 
@@ -110,7 +110,7 @@
 - **Documentos:** BO-II2145
 - **Fonte:** `OUTROS BOLETINS/BOLETIM SEVERINO - SINDICO.pdf`
 - **Status:** `confirmado_em_documento`
-- **Observações:** Prazo decadencial em torno de 01/12/2026.
+- **Observações:** Prazo decadencial estimado em 01/12/2026, já transcorrido na data-base (03/12/2026). Não localizada representação nos documentos recebidos; verificar o histórico integral do BO e a edição 2.
 - **Lacunas:** edição 2 do BO e histórico de edições; gravação do interfone, se existir
 
 ### 4.5 Ameaça a Leandro (escritório da administração)
@@ -312,7 +312,7 @@ Cada fato está ligado aos documentos que o sustentam e às fontes de origem. Qu
 
 | # | Descrição | Tipo | Responsável | Prazo |
 |---|---|---|---|---|
-| L1 | Edição 2 do BO II2145 e histórico de edições | C | advogado ou cliente | antes de 30/11/2026 |
+| L1 | Edição 2 do BO II2145 e histórico de edições | C | advogado ou cliente | já vencido o limite de 30/11/2026; verificação imediata |
 | L2 | Representação presencial de Myrella, Wesley, Yuri e Amaury | B | vítimas com o advogado | a validar: cerca de 28/02/2027 e 07/03/2027 |
 | L3 | Exame complementar do IML ou laudo indireto de Valtenis | C | advogado | sem prazo definido |
 | L4 | O que foi feito no TC 3010981/2026 depois de 02/06 (desarquivamento, diligências) | B | advogado | sem prazo definido |
@@ -362,6 +362,8 @@ Estas questões são factuais e não têm resposta neste relatório.
 
 ## 11. Mídias
 
+> **Ressalva:** os clipes recebidos pelo WhatsApp são reencodificados e não são os arquivos originais exportados do DVR. A identificação visual de pessoas nesses clipes não está confirmada. A gravação de tela do monitor da loja não permite, por si só, identificar pessoas nem comprovar uma briga.
+
 Análise de mídias (nov/2026), transcrita da seção 5 da análise de verificação (Anexo A):
 
 - **Clipes de DVR de 28/08:** três clipes (Portaria 11:20:34, Corredor 11:19:41, Elevador de serviço 11:22:35), enviados pelo WhatsApp em 08/09. Mostram um homem sem camisa com manchas vermelhas. Não há identificação de pessoas. O clipe do Corredor tem um salto no carimbo (11:19:45 → 11:20:39).
@@ -387,7 +389,7 @@ Itens corrigidos pelo próprio trabalho de verificação (ver Anexo A, seção 2
 
 - A análise inicial dizia que o processo do Valtenis não documentava o arquivamento. O processo foi lido depois e o documenta.
 - A frase "vou pegar você na rua" consta do termo de Severino de 02/06. Havia sido considerada inventada, e o registro está errado.
-- O prazo de Severino: a análise trata 30/11/2026 como limite seguro. Hoje é 03/12/2026, data posterior a esse limite.
+- O prazo de Severino: a análise tratava 30/11/2026 como limite seguro. Na data-base (03/12/2026) esse limite já transcorreu; isso é tratado como situação a verificar pelo advogado.
 
 ## 15. Anexos
 
