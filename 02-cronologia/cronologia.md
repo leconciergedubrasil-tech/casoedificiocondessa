@@ -18,7 +18,7 @@ Conversas com IA (pasta 06), materiais de método (07) e plataforma (09) **não 
 
 - **Data:** 2025-12-22 · 12:30 (BO); comunicação 15:36
 - **Local:** Copa dos funcionários, hall e portaria (relato de Valtenis)
-- **Descrição:** Valtenis (zelador) e Victor (unidade 71) brigam e ambos ficam feridos. Versão de Valtenis: Victor o agrediu simulando estar armado, voltou com um extintor e depois com uma faca; ele só se defendeu. Versão de Victor: foi tirar satisfação, Valtenis deu o primeiro soco com ajuda de um terceiro, e ele admite ter ido buscar uma faca. A PM atendeu; moradores relataram à PM o comportamento de Victor (Victor nega).
+- **Descrição:** Valtenis (zelador) e Victor (unidade 71) brigam e ambos ficam feridos. Versão de Valtenis: Victor o agrediu simulando estar armado, voltou com um extintor e depois com uma faca; ele só se defendeu. Versão de Victor: foi tirar satisfação, Valtenis deu o primeiro soco com ajuda de um terceiro, e ele admite ter ido buscar uma faca. A PM atendeu; moradores disseram à PM que Victor teve um surto psicótico (Victor nega).
 - **Pessoas:** Valtenis, Victor, terceiro não identificado, PM (VTR M 11130)
 - **Documentos:** BO-SS1682, LAUDO-IML-548611, LAUDO-IML-555577, PROC-1516681
 - **Fonte:** `VALTENIZ - ZELADOR/1 - PROCESSO LESAO.pdf`
@@ -77,7 +77,7 @@ Conversas com IA (pasta 06), materiais de método (07) e plataforma (09) **não 
 
 - **Data:** 2026-06-02
 - **Local:** 05º DP Aclimação; condomínio
-- **Descrição:** Fabrício declara e representa; Leandro oferece representação; Severino presta declarações; Valtenis presta declarações e nomeia testemunhas (Zeferino, Paulo, Márcio e André). O advogado Felipe Amirati Cangueiro acompanha. O abaixo-assinado dos moradores, datado de 02/06/2026, apoia medidas inclusive eventual ação de exclusão de condômino antissocial (unidade 71). O abaixo-assinado tem 66 linhas assinadas (21 + 21 + 21 + 3); a linha da unidade 91 se repete (mesmo nome), o que dá 65 pessoas. Zeferino (18), Paulo (50), Márcio (90) e André (55) assinaram, assim como Yuri, Amaury, Cleonice, Myrella e Wesley.
+- **Descrição:** Fabrício declara e representa; Leandro oferece representação; Severino presta declarações; Valtenis presta declarações e nomeia testemunhas (Zeferino, Paulo, Márcio e André). O advogado Felipe Amirati Cangueiro acompanha. O abaixo-assinado dos moradores, datado de 02/06/2026, apoia medidas inclusive eventual ação de exclusão de condômino antissocial (unidade 71). O abaixo-assinado tem 66 linhas assinadas (21 + 21 + 21 + 3); a linha da unidade 91 se repete (mesmo nome e CPF parcial nas páginas 2 e 4), o que dá 65 pessoas. Zeferino (18), Paulo (50), Márcio (90) e André (55) assinaram, assim como Yuri, Amaury, Cleonice, Myrella e Wesley.
 - **Pessoas:** Fabrício, Leandro, Severino, Valtenis, Felipe Amirati Cangueiro
 - **Documentos:** BO-IE7451, BO-II2145, BO-II3218, TERMO-VALTENIS-2026-06-02, ABAIXO-ASSINADO-2026-06-02
 - **Fonte:** `OUTROS BOLETINS/`; `VALTENIZ - ZELADOR/TESTEMUNHAS VALTENIS - ZELADOR.pdf`; `ABAIXO ASSINADO MORADORES/ABAIXO ASSINADO MORADORES.pdf`
