@@ -1,0 +1,21 @@
+EDIFÍCIO CONDESSA DE SÃO JOAQUIM — PACOTE DE FECHAMENTO FASE I
+Versão 3.1.2 | Data-base: 03/12/2026
+
+CONTEÚDO
+01 Relatório de Encerramento Documental — Fase I
+02 Briefing Executivo
+03 Inventário de Mídias e Orientação de Acesso
+04 Matrizes de Fontes, Divergências e Providências
+05 Registro Complementar — Conversa do Síndico
+06 Termo de Encerramento e Delimitação da Fase I
+07 Carta de Encaminhamento e Checklist de Entrega
+
+IMPORTANTE
+- A versão 3.1.1 deve ser preservada como histórico.
+- Os 185 registros de CFTV foram organizados para consulta; não foram individualmente analisados na Fase I.
+- A análise audiovisual, transcrição, comparação técnica e eventual perícia pertencem à Fase II, não iniciada.
+- O site é ambiente de consulta, não certificação de autenticidade ou integridade.
+- O manifesto possui campos de origem/captura ainda pendentes, conforme conferência informada.
+- O material da conversa do síndico deve ser preservado sob acesso restrito; trechos comerciais sem pertinência não devem ser compartilhados no pacote probatório.
+- Conferir permissões do site e manter privado o repositório GitHub.
+- O pacote foi produzido com base nas informações documentais e cruzamentos disponibilizados na conversa; não substitui conferência dos originais pelo advogado nem exame pericial.
