@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LSS — Painel Operacional</title>
+<style>
+  :root {
+    --gold: #a8892e; --gold-light: #c9a84c;
+    --bg: #0d0b08; --bg-card: #161310; --bg-input: #1c1814;
+    --text: #e8e0d4; --text-muted: #b0a898; --text-light: #f5f0e8;
+    --border: rgba(201, 168, 76, 0.2);
+    --font-serif: 'Merriweather', Georgia, serif;
+    --font-sans: 'Inter', -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font-sans); background: var(--bg); color: var(--text);
+    line-height: 1.6; font-size: 0.9rem; padding-bottom: 60px;
+  }
+  header {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(13,11,8,0.97); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0.7rem 1.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 0.8rem;
+  }
+  header .logo { font-weight: 700; color: var(--gold); font-size: 0.85rem; letter-spacing: 0.05em; }
+  header .logo span { color: var(--text-muted); font-weight: 300; }
+  header .actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+  header .actions button {
+    background: transparent; border: 1px solid var(--border); color: var(--text-muted);
+    padding: 0.35rem 0.8rem; border-radius: 4px; font-size: 0.7rem; cursor: pointer;
+    font-family: var(--font-sans); transition: all 0.2s;
+  }
+  header .actions button:hover { border-color: var(--gold); color: var(--gold); }
+  header .actions button.primary { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+  header .actions button.primary:hover { background: var(--gold-light); }
+  header .actions button.danger { border-color: #c97a4c; color: #c97a4c; }
+  header .actions button.danger:hover { background: rgba(201,122,76,0.1); }
+
+  nav.tabs {
+    display: flex; flex-wrap: wrap; gap: 0.3rem;
+    padding: 0.6rem 1.5rem; background: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 52px; z-index: 99; overflow-x: auto;
+  }
+  nav.tabs button {
+    background: transparent; border: none; color: var(--text-muted);
+    padding: 0.45rem 0.9rem; border-radius: 4px;
+    font-family: var(--font-sans); font-size: 0.72rem; cursor: pointer;
+    white-space: nowrap; transition: all 0.2s; letter-spacing: 0.03em;
+  }
+  nav.tabs button:hover { color: var(--text-light); background: rgba(201,168,76,0.06); }
+  nav.tabs button.active { color: var(--gold); background: rgba(201,168,76,0.1); font-weight: 600; }
+
+  main { max-width: 1000px; margin: 0 auto; padding: 1.5rem; }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; animation: fadeIn 0.2s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+  h1 { font-family: var(--font-serif); font-size: 1.8rem; color: var(--gold); margin-bottom: 0.3rem; }
+  h2 { font-family: var(--font-serif); font-size: 1.2rem; color: var(--gold-light); margin-top: 1.5rem; margin-bottom: 0.8rem; }
+  h3 { font-size: 0.78rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 1.2rem; margin-bottom: 0.4rem; }
+  p { margin-bottom: 0.8rem; color: var(--text); }
+  .subtitle { color: var(--text-muted); font-style: italic; margin-bottom: 1.5rem; font-size: 0.85rem; }
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 1.2rem; margin-bottom: 1rem;
+  }
+  label {
+    display: block; font-size: 0.7rem; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.05em;
+    margin-bottom: 0.25rem; margin-top: 0.8rem;
+  }
+  input[type="text"], input[type="date"], input[type="time"],
+  input[type="email"], input[type="tel"], input[type="number"], textarea, select {
+    width: 100%; background: var(--bg-input); border: 1px solid var(--border);
+    border-radius: 4px; color: var(--text-light); padding: 0.55rem 0.7rem;
+    font-family: var(--font-sans); font-size: 0.85rem; transition: border-color 0.2s;
+  }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: var(--gold); }
+  textarea { min-height: 70px; resize: vertical; line-height: 1.5; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.7rem; }
+  .checkbox-group { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 0.3rem; }
+  .checkbox-group label {
+    display: flex; align-items: center; gap: 0.35rem;
+    text-transform: none; letter-spacing: 0; font-size: 0.82rem;
+    color: var(--text); margin: 0; cursor: pointer;
+  }
+  .checkbox-group input[type="checkbox"] { width: auto; accent-color: var(--gold); }
+
+  table { width: 100%; border-collapse: collapse; margin: 0.8rem 0; font-size: 0.8rem; }
+  th {
+    background: var(--bg-input); color: var(--gold); text-align: left;
+    padding: 0.45rem 0.6rem; border-bottom: 2px solid var(--gold);
+    font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.05em;
+  }
+  td { padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--border); }
+
+  .status-bar {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: rgba(13,11,8,0.97); backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border); padding: 0.5rem 1.5rem;
+    font-size: 0.7rem; display: flex; justify-content: space-between;
+    align-items: center; z-index: 100; color: var(--text-muted);
+  }
+  .status-bar .saved { color: #6b9e6b; }
+  .status-bar .unsaved { color: #c97a4c; }
+
+  .badge {
+    display: inline-block; background: rgba(201,168,76,0.15); color: var(--gold);
+    padding: 0.15rem 0.6rem; border-radius: 4px; font-size: 0.6rem;
+    letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 0.4rem;
+  }
+  .btn {
+    display: inline-block; background: var(--gold); color: var(--bg);
+    border: none; border-radius: 4px; padding: 0.55rem 1.1rem;
+    font-family: var(--font-sans); font-size: 0.72rem; font-weight: 600;
+    letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer;
+    transition: background 0.2s; text-decoration: none; margin-right: 0.4rem; margin-top: 0.5rem;
+  }
+  .btn:hover { background: var(--gold-light); }
+  .btn-outline { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+  .btn-outline:hover { background: rgba(201,168,76,0.1); }
+  .btn-sm { padding: 0.3rem 0.6rem; font-size: 0.65rem; }
+
+  #contrato-conteudo {
+    background: #fff; color: #111; padding: 2rem; border-radius: 6px;
+    font-family: Georgia, serif; font-size: 0.8rem; line-height: 1.7;
+  }
+  #contrato-conteudo h1 { color: #111; font-size: 1.3rem; text-align: center; }
+  #contrato-conteudo p { color: #111; }
+  #contrato-conteudo strong { color: #000; }
+  #contrato-conteudo table { color: #111; }
+  #contrato-conteudo td { border-color: #ccc; }
+
+  @media (max-width: 768px) {
+    header { flex-direction: column; align-items: flex-start; }
+    nav.tabs { top: auto; position: relative; }
+    h1 { font-size: 1.4rem; }
+    main { padding: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">⚖️ LSS <span>OPERACIONAL</span></div>
+  <div class="actions">
+    <button onclick="exportarJSON()" class="primary">📥 Exportar JSON</button>
+    <button onclick="document.getElementById('import-file').click()">📤 Importar</button>
+    <input type="file" id="import-file" accept=".json" style="display:none" onchange="importarJSON(event)">
+    <button onclick="sincronizarNuvem()">☁️ Nuvem</button>
+    <button onclick="limparTudo()" class="danger">🗑️ Limpar</button>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="active" data-tab="painel">Painel</button>
+  <button data-tab="intake">1. Intake</button>
+  <button data-tab="protocolo">2. F1–F10</button>
+  <button data-tab="inventario">3. Inventário</button>
+  <button data-tab="matriz">4. Matriz</button>
+  <button data-tab="contradicoes">5. Contradições</button>
+  <button data-tab="preservacao">6. Preservação</button>
+  <button data-tab="testemunhas">7. Testemunhas</button>
+  <button data-tab="lacunas">8. Lacunas</button>
+  <button data-tab="executive">9. Executive</button>
+  <button data-tab="counsel">10. Counsel</button>
+  <button data-tab="contrato">Contrato</button>
+  <button data-tab="pagamentos">Pagamentos</button>
+  <button data-tab="assinatura">Assinatura</button>
+</nav>
+
+<main>
+
+<!-- ══════════ PAINEL ══════════ -->
+<div class="tab-content active" id="tab-painel">
+  <span class="badge">Painel Operacional</span>
+  <h1>Litigation Support Strategist</h1>
+  <p class="subtitle">Arquiteto de Caso — Fatos, Provas, Dossiê</p>
+
+  <div class="card">
+    <h3>Identificação do Caso Atual</h3>
+    <div class="row">
+      <div><label>Nome do Caso</label><input type="text" data-field="caso.nome" placeholder="Ex: Edifício Condessa"></div>
+      <div><label>Data de Abertura</label><input type="date" data-field="caso.data"></div>
+    </div>
+    <label>Responsável</label>
+    <input type="text" data-field="caso.responsavel" value="Solomon Von Herclestein" readonly>
+  </div>
+
+  <div class="card">
+    <h3>Status dos Formulários</h3>
+    <div id="status-formularios"></div>
+  </div>
+
+  <div class="card">
+    <h3>Resumo Financeiro</h3>
+    <div id="resumo-financeiro"></div>
+  </div>
+
+  <div class="card">
+    <h3>Backup e Sincronização</h3>
+    <p>Os dados são salvos automaticamente no navegador. Para backup na nuvem, use o botão "Nuvem" ou exporte o JSON.</p>
+    <button class="btn" onclick="exportarJSON()">📥 Exportar JSON</button>
+    <button class="btn btn-outline" onclick="sincronizarNuvem()">☁️ Sincronizar Nuvem</button>
+  </div>
+</div>
+
+<!-- ══════════ 1. INTAKE ══════════ -->
+<div class="tab-content" id="tab-intake">
+  <span class="badge">Formulário 1</span>
+  <h1>Intake Estratégico</h1>
+  <p class="subtitle">Primeiro contato com o cliente.</p>
+
+  <div class="card">
+    <h3>1. Identificação do Cliente</h3>
+    <label>Nome / Razão Social</label><input type="text" data-field="intake.cliente">
+    <label>Representante</label><input type="text" data-field="intake.representante">
+    <div class="row">
+      <div><label>Contato</label><input type="tel" data-field="intake.contato"></div>
+      <div><label>E-mail</label><input type="email" data-field="intake.email"></div>
+    </div>
+    <label>Endereço</label><input type="text" data-field="intake.endereco">
+  </div>
+
+  <div class="card">
+    <h3>2. Objetivo do Cliente</h3>
+    <div class="checkbox-group">
+      <label><input type="checkbox" data-field="intake.objetivo.afastamento"> Afastamento / exclusão</label>
+      <label><input type="checkbox" data-field="intake.objetivo.criminal"> Medida criminal</label>
+      <label><input type="checkbox" data-field="intake.objetivo.indenizacao"> Indenização</label>
+      <label><input type="checkbox" data-field="intake.objetivo.organizacao"> Organização de caso</label>
+    </div>
+    <label>Outro objetivo</label><input type="text" data-field="intake.objetivo.outro">
+  </div>
+
+  <div class="card">
+    <h3>3. Pessoas Envolvidas</h3>
+    <label>Agressor</label><input type="text" data-field="intake.agressor">
+    <label>Vítimas</label><input type="text" data-field="intake.vitimas">
+    <label>Testemunhas</label><input type="text" data-field="intake.testemunhas">
+    <label>Autoridades envolvidas</label><input type="text" data-field="intake.autoridades">
+  </div>
+
+  <div class="card">
+    <h3>4. Incidentes Críticos</h3>
+    <label>Incidente 1</label><textarea data-field="intake.incidente1"></textarea>
+    <label>Incidente 2</label><textarea data-field="intake.incidente2"></textarea>
+    <label>Incidente 3</label><textarea data-field="intake.incidente3"></textarea>
+  </div>
+
+  <div class="card">
+    <h3>5. Urgências Documentais</h3>
+    <div class="checkbox-group">
+      <label><input type="checkbox" data-field="intake.urgencia.cftv"> CFTV em risco</label>
+      <label><input type="checkbox" data-field="intake.urgencia.mensagens"> Mensagens em risco</label>
+      <label><input type="checkbox" data-field="intake.urgencia.bo"> BO a registrar</label>
+      <label><input type="checkbox" data-field="intake.urgencia.laudo"> Laudo a obter</label>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>6. Primeira Matriz de Risco</h3>
+    <div class="checkbox-group">
+      <label><input type="checkbox" data-field="intake.risco.ameaca"> Existe ameaça atual</label>
+      <label><input type="checkbox" data-field="intake.risco.repeticao"> Risco de repetição imediata</label>
+      <label><input type="checkbox" data-field="intake.risco.bifurcacao"> Provável bifurcação criminal + civil</label>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>7. Observações</h3>
+    <textarea data-field="intake.observacoes" style="min-height:100px;"></textarea>
+  </div>
+</div>
+
+<!-- ══════════ 2. PROTOCOLO ══════════ -->
+<div class="tab-content" id="tab-protocolo">
+  <span class="badge">Formulário 2</span>
+  <h1>Protocolo F1–F10</h1>
+  <p class="subtitle">Entrevista estruturada por incidente.</p>
+  <div id="protocolo-container"></div>
+  <button class="btn" onclick="adicionarIncidente()">+ Adicionar Incidente</button>
+</div>
+
+<!-- ══════════ 3. INVENTÁRIO ══════════ -->
+<div class="tab-content" id="tab-inventario">
+  <span class="badge">Formulário 3</span>
+  <h1>Inventário Documental</h1>
+  <p class="subtitle">Catálogo de todos os documentos do caso.</p>
+  <div id="inventario-container"></div>
+  <button class="btn" onclick="adicionarDocumento()">+ Adicionar Documento</button>
+</div>
+
+<!-- ══════════ 4. MATRIZ ══════════ -->
+<div class="tab-content" id="tab-matriz">
+  <span class="badge">Formulário 4</span>
+  <h1>Matriz Probatória</h1>
+  <p class="subtitle">Relação fato × prova.</p>
+  <div id="matriz-container"></div>
+  <button class="btn" onclick="adicionarEpisodioMatriz()">+ Adicionar Episódio</button>
+</div>
+
+<!-- ══════════ 5. CONTRADIÇÕES ══════════ -->
+<div class="tab-content" id="tab-contradicoes">
+  <span class="badge">Formulário 5</span>
+  <h1>Contradiction Matrix</h1>
+  <p class="subtitle">Mapeamento de contradições.</p>
+  <div id="contradicoes-container"></div>
+  <button class="btn" onclick="adicionarContradicao()">+ Adicionar Contradição</button>
+</div>
+
+<!-- ══════════ 6. PRESERVAÇÃO ══════════ -->
+<div class="tab-content" id="tab-preservacao">
+  <span class="badge">Formulário 6</span>
+  <h1>Preservation Log</h1>
+  <p class="subtitle">Controle de preservação de evidências.</p>
+  <div id="preservacao-container"></div>
+  <button class="btn" onclick="adicionarPreservacao()">+ Adicionar Evidência</button>
+</div>
+
+<!-- ══════════ 7. TESTEMUNHAS ══════════ -->
+<div class="tab-content" id="tab-testemunhas">
+  <span class="badge">Formulário 7</span>
+  <h1>Witness Intelligence</h1>
+  <p class="subtitle">Mapa de testemunhas.</p>
+  <div id="testemunhas-container"></div>
+  <button class="btn" onclick="adicionarTestemunha()">+ Adicionar Testemunha</button>
+</div>
+
+<!-- ══════════ 8. LACUNAS ══════════ -->
+<div class="tab-content" id="tab-lacunas">
+  <span class="badge">Formulário 8</span>
+  <h1>Gap Analysis</h1>
+  <p class="subtitle">Identificação de lacunas.</p>
+  <div id="lacunas-container"></div>
+  <button class="btn" onclick="adicionarLacuna()">+ Adicionar Lacuna</button>
+</div>
+
+<!-- ══════════ 9. EXECUTIVE ══════════ -->
+<div class="tab-content" id="tab-executive">
+  <span class="badge">Formulário 9</span>
+  <h1>Executive Brief</h1>
+  <p class="subtitle">Documento-síntese para o counsel.</p>
+  <div class="card">
+    <h3>Problema Identificado</h3><textarea data-field="executive.problema"></textarea>
+    <h3>Fatos Críticos</h3><textarea data-field="executive.fatos"></textarea>
+    <h3>Provas Disponíveis</h3><textarea data-field="executive.provas"></textarea>
+    <h3>Riscos Imediatos</h3><textarea data-field="executive.riscos"></textarea>
+    <h3>Questões para o Profissional Habilitado</h3><textarea data-field="executive.questoes"></textarea>
+    <h3>Próximos Passos</h3><textarea data-field="executive.proximos"></textarea>
+  </div>
+</div>
+
+<!-- ══════════ 10. COUNSEL ══════════ -->
+<div class="tab-content" id="tab-counsel">
+  <span class="badge">Formulário 10</span>
+  <h1>Critérios de Seleção de Counsel</h1>
+  <p class="subtitle">Critérios técnicos para seleção de advogado.</p>
+  <div class="card">
+    <p style="font-size:0.8rem; color:var(--text-muted);">Este documento tem caráter exclusivamente técnico e informativo. Não constitui indicação, recomendação ou intermediação. A escolha, contratação e remuneração do profissional são de responsabilidade exclusiva do Cliente.</p>
+  </div>
+  <div id="counsel-container"></div>
+  <button class="btn" onclick="adicionarCriterioCounsel()">+ Adicionar Critério</button>
+</div>
+
+<!-- ══════════ 11. CONTRATO ══════════ -->
+<div class="tab-content" id="tab-contrato">
+  <span class="badge">Operacional</span>
+  <h1>Contrato</h1>
+  <p class="subtitle">Geração do contrato preenchido com os dados do caso.</p>
+
+  <div class="card">
+    <h3>Dados do Consultor</h3>
+    <div class="row">
+      <div><label>CPF</label><input type="text" data-field="contrato.consultor.cpf" placeholder="000.000.000-00"></div>
+      <div><label>Telefone</label><input type="tel" data-field="contrato.consultor.telefone"></div>
+    </div>
+    <label>E-mail</label><input type="email" data-field="contrato.consultor.email">
+    <label>Chave PIX (opcional)</label><input type="text" data-field="contrato.consultor.pix">
+  </div>
+
+  <div class="card">
+    <h3>Valores das Fases</h3>
+    <div class="row">
+      <div><label>Fase I — Diagnóstico</label><input type="text" data-field="contrato.valor.fase1" value="R$ 1.200,00"></div>
+      <div><label>Fase III — Seleção Counsel</label><input type="text" data-field="contrato.valor.fase3" value="R$ 2.000,00"></div>
+      <div><label>Fase V — Retainer</label><input type="text" data-field="contrato.valor.fase5" value="R$ 2.000,00/mês"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Status do Contrato</h3>
+    <select data-field="contrato.status">
+      <option value="rascunho">📝 Rascunho</option>
+      <option value="enviado">📤 Enviado</option>
+      <option value="assinado">✅ Assinado</option>
+      <option value="arquivado">📦 Arquivado</option>
+    </select>
+    <div class="row">
+      <div><label>Data de Envio</label><input type="date" data-field="contrato.dataEnvio"></div>
+      <div><label>Data de Assinatura</label><input type="date" data-field="contrato.dataAssinatura"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Ações</h3>
+    <button class="btn" onclick="visualizarContrato()">👁️ Visualizar</button>
+    <button class="btn btn-outline" onclick="baixarContratoPDF()">📥 Baixar PDF</button>
+    <button class="btn btn-outline" onclick="imprimirContrato()">🖨️ Imprimir</button>
+  </div>
+
+  <div class="card" id="preview-contrato" style="display:none;">
+    <h3>Pré-visualização</h3>
+    <div id="contrato-conteudo"></div>
+  </div>
+</div>
+
+<!-- ══════════ 12. PAGAMENTOS ══════════ -->
+<div class="tab-content" id="tab-pagamentos">
+  <span class="badge">Operacional</span>
+  <h1>Pagamentos</h1>
+  <p class="subtitle">Controle financeiro — RPA, INSS, ISS, valor líquido.</p>
+
+  <div class="card">
+    <h3>Alíquotas do Contador</h3>
+    <div class="row">
+      <div><label>Alíquota INSS (%)</label><input type="number" data-field="pagamento.aliquota.inss" placeholder="11" step="0.01"></div>
+      <div><label>Alíquota ISS (%)</label><input type="number" data-field="pagamento.aliquota.iss" placeholder="5" step="0.01"></div>
+    </div>
+  </div>
+
+  <div id="pagamentos-container"></div>
+  <button class="btn" onclick="adicionarPagamento()">+ Adicionar Pagamento</button>
+
+  <div class="card" style="margin-top:2rem;">
+    <h3>Consolidado</h3>
+    <div id="pagamentos-consolidado"></div>
+    <button class="btn btn-outline" onclick="exportarPagamentosCSV()">📥 Exportar CSV</button>
+  </div>
+</div>
+
+<!-- ══════════ 13. ASSINATURA ══════════ -->
+<div class="tab-content" id="tab-assinatura">
+  <span class="badge">Operacional</span>
+  <h1>Assinatura Digital</h1>
+  <p class="subtitle">Gestão de assinatura eletrônica via gov.br.</p>
+
+  <div class="card">
+    <h3>Como funciona</h3>
+    <ol style="font-size:0.85rem; padding-left:1.5rem;">
+      <li>Gere o PDF do contrato na aba <strong>Contrato</strong></li>
+      <li>Acesse <a href="https://assinatura.gov.br" target="_blank" style="color:var(--gold);">assinatura.gov.br</a></li>
+      <li>Faça upload do PDF e adicione os assinantes</li>
+      <li>Cada parte assina com sua conta gov.br (nível prata ou ouro)</li>
+      <li>Baixe o PDF assinado e anexe aqui</li>
+    </ol>
+    <button class="btn" onclick="window.open('https://assinatura.gov.br','_blank')">🔐 Abrir assinatura.gov.br</button>
+  </div>
+
+  <div id="assinaturas-container"></div>
+  <button class="btn" onclick="adicionarAssinatura()">+ Adicionar Documento</button>
+</div>
+
+</main>
+
+<div class="status-bar">
+  <span id="status-text">Aguardando preenchimento...</span>
+  <span id="status-time"></span>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════════════
+// STORAGE
+// ═══════════════════════════════════════════════════════════════
+const STORAGE_KEY = 'lss_dados_v3';
+
+function carregarDados() {
+  const d = localStorage.getItem(STORAGE_KEY);
+  return d ? JSON.parse(d) : {};
+}
+function salvarDados(dados) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(dados));
+  atualizarStatus('salvo');
+}
+function atualizarStatus(tipo) {
+  const el = document.getElementById('status-text');
+  const time = document.getElementById('status-time');
+  const agora = new Date().toLocaleTimeString('pt-BR');
+  if (tipo === 'salvo') { el.textContent = '✓ Dados salvos automaticamente'; el.className = 'saved'; }
+  else if (tipo === 'alterado') { el.textContent = '● Alterações pendentes...'; el.className = 'unsaved'; }
+  time.textContent = agora;
+}
+
+// ═══════════════════════════════════════════════════════════════
+// TABS
+// ═══════════════════════════════════════════════════════════════
+document.querySelectorAll('nav.tabs button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (btn.dataset.tab === 'painel') { atualizarStatusFormularios(); atualizarResumoFinanceiro(); }
+    if (btn.dataset.tab === 'pagamentos') atualizarConsolidado();
+  });
+});
+
+// ═══════════════════════════════════════════════════════════════
+// AUTO-SAVE
+// ═══════════════════════════════════════════════════════════════
+let timeoutSalvar;
+function bindAutoSave(input) {
+  const dados = carregarDados();
+  const field = input.dataset.field;
+  if (dados[field] !== undefined) {
+    if (input.type === 'checkbox') input.checked = dados[field];
+    else input.value = dados[field];
+  }
+  const evento = input.type === 'checkbox' ? 'change' : 'input';
+  input.addEventListener(evento, () => {
+    atualizarStatus('alterado');
+    clearTimeout(timeoutSalvar);
+    timeoutSalvar = setTimeout(() => {
+      const d = carregarDados();
+      d[field] = input.type === 'checkbox' ? input.checked : input.value;
+      salvarDados(d);
+    }, 600);
+  });
+}
+document.querySelectorAll('[data-field]').forEach(bindAutoSave);
+
+// ═══════════════════════════════════════════════════════════════
+// REMOVER BLOCO
+// ═══════════════════════════════════════════════════════════════
+function removerBloco(btn) {
+  if (confirm('Remover este bloco?')) { btn.closest('.card').remove(); atualizarStatus('alterado'); }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// PROTOCOLO F1–F10
+// ═══════════════════════════════════════════════════════════════
+let incidenteCount = 0;
+function adicionarIncidente() {
+  incidenteCount++;
+  const id = incidenteCount;
+  const container = document.getElementById('protocolo-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Incidente #${id}</h3>
+    <div class="row">
+      <div><label>F1 — Data</label><input type="date" data-field="protocolo.${id}.data"></div>
+      <div><label>F1 — Hora</label><input type="time" data-field="protocolo.${id}.hora"></div>
+    </div>
+    <label>F2 — Quem estava envolvido</label><input type="text" data-field="protocolo.${id}.quem">
+    <label>F3 — Onde aconteceu</label><input type="text" data-field="protocolo.${id}.onde">
+    <label>F4 — O que aconteceu (sem interpretação)</label><textarea data-field="protocolo.${id}.oque"></textarea>
+    <label>F5 — Houve ameaça?</label>
+    <select data-field="protocolo.${id}.ameaca"><option value="">—</option><option>Não</option><option>Sim — verbal</option><option>Sim — escrita</option><option>Sim — implícita</option></select>
+    <label>F6 — Houve agressão física?</label>
+    <select data-field="protocolo.${id}.agressao"><option value="">—</option><option>Não</option><option>Empurrão</option><option>Soco</option><option>Chute</option><option>Outro</option></select>
+    <label>F7 — Houve atendimento médico?</label><input type="text" data-field="protocolo.${id}.medico">
+    <label>F8 — Existe BO?</label><input type="text" data-field="protocolo.${id}.bo">
+    <label>F9 — Testemunhas</label><input type="text" data-field="protocolo.${id}.testemunhas">
+    <label>F10 — Câmera / Áudio / Mensagem / Vídeo</label><input type="text" data-field="protocolo.${id}.midia">
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// INVENTÁRIO
+// ═══════════════════════════════════════════════════════════════
+let docCount = 0;
+function adicionarDocumento() {
+  docCount++;
+  const id = docCount;
+  const container = document.getElementById('inventario-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Documento #${id}</h3>
+    <label>Tipo</label>
+    <select data-field="inventario.${id}.tipo">
+      <option value="">—</option><option>BO</option><option>Laudo Médico</option><option>CFTV</option>
+      <option>Mensagens/Áudio</option><option>Ata de Assembleia</option><option>Convenção</option>
+      <option>Notificações</option><option>Fotos/Vídeos</option><option>Outro</option>
+    </select>
+    <div class="row">
+      <div><label>Quantidade</label><input type="text" data-field="inventario.${id}.qtd"></div>
+      <div><label>Localização</label><input type="text" data-field="inventario.${id}.local"></div>
+    </div>
+    <label>Controlado por</label><input type="text" data-field="inventario.${id}.controlador">
+    <label>Estado</label>
+    <select data-field="inventario.${id}.estado">
+      <option value="">—</option><option>✅ Íntegro</option><option>⏳ Em obtenção</option>
+      <option>⚠️ Em risco</option><option>❌ Perdido</option>
+    </select>
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// MATRIZ
+// ═══════════════════════════════════════════════════════════════
+let epCount = 0;
+function adicionarEpisodioMatriz() {
+  epCount++;
+  const id = epCount;
+  const container = document.getElementById('matriz-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Episódio #${id}</h3>
+    <label>Fato Principal</label><input type="text" data-field="matriz.${id}.fato">
+    <div class="row">
+      <div><label>BO?</label><select data-field="matriz.${id}.bo"><option value="">—</option><option>Sim</option><option>Não</option></select></div>
+      <div><label>Médico?</label><select data-field="matriz.${id}.medico"><option value="">—</option><option>Sim</option><option>Não</option></select></div>
+      <div><label>CFTV?</label><select data-field="matriz.${id}.cftv"><option value="">—</option><option>Sim</option><option>Não</option></select></div>
+    </div>
+    <div class="row">
+      <div><label>Áudio?</label><select data-field="matriz.${id}.audio"><option value="">—</option><option>Sim</option><option>Não</option></select></div>
+      <div><label>Mensagem?</label><select data-field="matriz.${id}.mensagem"><option value="">—</option><option>Sim</option><option>Não</option></select></div>
+      <div><label>Testemunha?</label><select data-field="matriz.${id}.testemunha"><option value="">—</option><option>Sim</option><option>Não</option></select></div>
+    </div>
+    <label>Status</label>
+    <select data-field="matriz.${id}.status">
+      <option value="">—</option><option>✅ Disponível</option><option>⏳ Em obtenção</option>
+      <option>⚠️ Em risco</option><option>❌ Perdida</option>
+    </select>
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// CONTRADIÇÕES
+// ═══════════════════════════════════════════════════════════════
+let ctrCount = 0;
+function adicionarContradicao() {
+  ctrCount++;
+  const id = ctrCount;
+  const container = document.getElementById('contradicoes-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Contradição #${id}</h3>
+    <label>Afirmação</label><input type="text" data-field="contradicoes.${id}.afirmacao">
+    <label>Fonte</label><input type="text" data-field="contradicoes.${id}.fonte">
+    <label>Documento</label><input type="text" data-field="contradicoes.${id}.documento">
+    <label>Data</label><input type="date" data-field="contradicoes.${id}.data">
+    <label>Conflito</label><textarea data-field="contradicoes.${id}.conflito"></textarea>
+    <label>Questão a esclarecer</label><input type="text" data-field="contradicoes.${id}.questao">
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// PRESERVAÇÃO
+// ═══════════════════════════════════════════════════════════════
+let presCount = 0;
+function adicionarPreservacao() {
+  presCount++;
+  const id = presCount;
+  const container = document.getElementById('preservacao-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Evidência #${id}</h3>
+    <label>Evidência</label><input type="text" data-field="preservacao.${id}.evidencia">
+    <div class="row">
+      <div><label>Tipo</label><input type="text" data-field="preservacao.${id}.tipo"></div>
+      <div><label>Controlador</label><input type="text" data-field="preservacao.${id}.controlador"></div>
+    </div>
+    <label>Prazo de retenção</label><input type="text" data-field="preservacao.${id}.prazo">
+    <label>Ação recomendada</label><input type="text" data-field="preservacao.${id}.acao">
+    <label>Responsável</label><input type="text" data-field="preservacao.${id}.responsavel">
+    <label>Status</label>
+    <select data-field="preservacao.${id}.status">
+      <option value="">—</option><option>✅ Feito</option><option>⏳ Pendente</option><option>⚠️ Urgente</option>
+    </select>
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// TESTEMUNHAS
+// ═══════════════════════════════════════════════════════════════
+let testCount = 0;
+function adicionarTestemunha() {
+  testCount++;
+  const id = testCount;
+  const container = document.getElementById('testemunhas-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Testemunha #${id}</h3>
+    <label>Nome Completo</label><input type="text" data-field="testemunhas.${id}.nome">
+    <label>Relacionamento</label><input type="text" data-field="testemunhas.${id}.relacionamento">
+    <label>Contato</label><input type="text" data-field="testemunhas.${id}.contato">
+    <label>Fonte do Conhecimento</label><input type="text" data-field="testemunhas.${id}.fonte">
+    <label>Confiabilidade</label>
+    <select data-field="testemunhas.${id}.confiabilidade">
+      <option value="">—</option><option>🟢 Alta</option><option>🟡 Média</option><option>🔴 Baixa</option>
+    </select>
+    <label>Disponibilidade</label>
+    <select data-field="testemunhas.${id}.disponibilidade">
+      <option value="">—</option><option>Disposto a depor</option><option>Indeciso</option><option>Recusa</option>
+    </select>
+    <label>Depoimento (resumo)</label><textarea data-field="testemunhas.${id}.depoimento"></textarea>
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// LACUNAS
+// ═══════════════════════════════════════════════════════════════
+let lacCount = 0;
+function adicionarLacuna() {
+  lacCount++;
+  const id = lacCount;
+  const container = document.getElementById('lacunas-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Lacuna #${id}</h3>
+    <label>O que sabemos</label><textarea data-field="lacunas.${id}.sabemos"></textarea>
+    <label>O que não sabemos</label><textarea data-field="lacunas.${id}.naosabemos"></textarea>
+    <label>O que deveria existir</label><textarea data-field="lacunas.${id}.deveria"></textarea>
+    <label>O que precisa ser localizado</label><input type="text" data-field="lacunas.${id}.localizar">
+    <label>O que pode ser perdido</label><input type="text" data-field="lacunas.${id}.perdido">
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// COUNSEL
+// ═══════════════════════════════════════════════════════════════
+let couCount = 0;
+function adicionarCriterioCounsel() {
+  couCount++;
+  const id = couCount;
+  const container = document.getElementById('counsel-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Critério #${id}</h3>
+    <label>Critério</label><input type="text" data-field="counsel.${id}.criterio">
+    <div class="row">
+      <div><label>Advogado A</label><input type="text" data-field="counsel.${id}.advA"></div>
+      <div><label>Advogado B</label><input type="text" data-field="counsel.${id}.advB"></div>
+      <div><label>Advogado C</label><input type="text" data-field="counsel.${id}.advC"></div>
+    </div>
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// CONTRATO — Geração
+// ═══════════════════════════════════════════════════════════════
+function gerarContratoHTML() {
+  const d = carregarDados();
+  const cliente = d['intake.cliente'] || '[Cliente]';
+  const representante = d['intake.representante'] || '[Representante]';
+  const email = d['intake.email'] || '[E-mail]';
+  const cpfConsultor = d['contrato.consultor.cpf'] || '[CPF]';
+  const telefone = d['contrato.consultor.telefone'] || '[Telefone]';
+  const emailConsultor = d['contrato.consultor.email'] || '[E-mail]';
+  const fase1 = d['contrato.valor.fase1'] || 'R$ 1.200,00';
+  const fase3 = d['contrato.valor.fase3'] || 'R$ 2.000,00';
+  const fase5 = d['contrato.valor.fase5'] || 'R$ 2.000,00/mês';
+  const dataHoje = new Date().toLocaleDateString('pt-BR');
+
+  return `
+    <h1>DIAGNÓSTICO ESTRATÉGICO</h1>
+    <p style="text-align:center; font-size:0.9rem; color:#555; margin-bottom:2rem;">Serviço de Arquitetura de Caso — Litigation Support Strategist</p>
+
+    <p><strong>1. DADOS DA PROPOSTA</strong></p>
+    <table style="width:100%; font-size:0.8rem; margin-bottom:1.5rem;">
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;"><strong>Cliente</strong></td><td style="padding:0.3rem; border:1px solid #ccc;">${cliente}</td></tr>
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;"><strong>Representante</strong></td><td style="padding:0.3rem; border:1px solid #ccc;">${representante}</td></tr>
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;"><strong>E-mail</strong></td><td style="padding:0.3rem; border:1px solid #ccc;">${email}</td></tr>
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;"><strong>Consultor</strong></td><td style="padding:0.3rem; border:1px solid #ccc;">Solomon Von Herclestein</td></tr>
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;"><strong>CPF</strong></td><td style="padding:0.3rem; border:1px solid #ccc;">${cpfConsultor}</td></tr>
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;"><strong>Contato</strong></td><td style="padding:0.3rem; border:1px solid #ccc;">${telefone} | ${emailConsultor}</td></tr>
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;"><strong>Data</strong></td><td style="padding:0.3rem; border:1px solid #ccc;">${dataHoje}</td></tr>
+    </table>
+
+    <p><strong>2. SERVIÇO CONTRATADO</strong></p>
+    <p>Diagnóstico Estratégico — Serviço de Arquitetura de Caso. Análise estratégica que transforma um conjunto desorganizado de fatos, documentos e provas em uma estrutura documentada, cronológica e verificável, pronta para subsidiar a contratação de profissional habilitado para representação judicial.</p>
+
+    <p><strong>3. ESCOPO INCLUSO — FASE I</strong></p>
+    <ul style="font-size:0.85rem;">
+      <li>Reunião diagnóstica (90–120 minutos)</li>
+      <li>Reconstrução factual estruturada com cronologia</li>
+      <li>Inventário documental catalogado</li>
+      <li>Matriz probatória preliminar</li>
+      <li>Mapa de testemunhas</li>
+      <li>Análise de lacunas e contradições</li>
+      <li>Dossiê Estratégico do Caso</li>
+      <li>Briefing executivo (2–3 páginas)</li>
+    </ul>
+
+    <p><strong>4. ESCOPO NÃO INCLUSO</strong></p>
+    <p>Interpretação de lei, definição de tese jurídica, elaboração de petições, representação em juízo, participação em audiências, consultoria jurídica, cobrança de honorários advocatícios, indicação de advogado com comissão.</p>
+
+    <p><strong>5. HONORÁRIOS</strong></p>
+    <table style="width:100%; font-size:0.8rem; margin-bottom:1rem;">
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;">Fase I — Diagnóstico Estratégico</td><td style="padding:0.3rem; border:1px solid #ccc;">${fase1}</td></tr>
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;">Fase III — Apoio à Seleção de Counsel</td><td style="padding:0.3rem; border:1px solid #ccc;">${fase3}</td></tr>
+      <tr><td style="padding:0.3rem; border:1px solid #ccc;">Fase V — Acompanhamento Estratégico</td><td style="padding:0.3rem; border:1px solid #ccc;">${fase5}</td></tr>
+    </table>
+
+    <p><strong>6. PAGAMENTO — FASE I</strong></p>
+    <p>Valor bruto: ${fase1}. Forma: dinheiro em espécie, mediante emissão de RPA pelo Cliente. Retenções de INSS e ISS na fonte, conforme legislação aplicável. Pagamento antes da realização da reunião diagnóstica.</p>
+
+    <p><strong>7. PRAZO</strong></p>
+    <p>Reunião conforme data acordada. Entrega do Dossiê Estratégico: 5 a 7 dias úteis após a reunião.</p>
+
+    <p><strong>8. NATUREZA DO SERVIÇO</strong></p>
+    <p>Este serviço não compreende representação judicial, elaboração de petições, participação em audiências ou qualquer ato privativo de advocacia. Caso sejam necessárias medidas judiciais, o Cliente contratará diretamente advogado legalmente habilitado.</p>
+
+    <p><strong>9. AUSÊNCIA DE GARANTIA DE RESULTADO</strong></p>
+    <p>Este serviço tem natureza diagnóstica e estratégica. Não constitui promessa ou garantia de resultado.</p>
+
+    <p><strong>10. CONFIDENCIALIDADE E LGPD</strong></p>
+    <p>As informações, documentos e dados fornecidos pelo Cliente serão tratados de forma confidencial, em conformidade com a Lei nº 13.709/2018.</p>
+
+    <p><strong>11. ENCERRAMENTO E RESCISÃO</strong></p>
+    <p>Este serviço é autossuficiente. Caso o Cliente não contrate as fases posteriores, a relação comercial se encerra, sem reembolso.</p>
+
+    <p><strong>12. ACEITE E ASSINATURA</strong></p>
+    <p>Pelo presente, as partes concordam com os termos acima e contratam o Diagnóstico Estratégico nas condições estabelecidas.</p>
+
+    <table style="width:100%; margin-top:3rem; font-size:0.8rem;">
+      <tr>
+        <td style="padding:1rem; border-top:1px solid #333; text-align:center; width:45%;">${cliente}<br><small>Assinatura do Síndico/Representante</small></td>
+        <td style="width:10%;"></td>
+        <td style="padding:1rem; border-top:1px solid #333; text-align:center; width:45%;">Solomon Von Herclestein<br><small>Litigation Support Strategist</small></td>
+      </tr>
+    </table>
+
+    <p style="text-align:center; margin-top:3rem; font-size:0.75rem; color:#666; font-style:italic;">
+      "Antes de um caso ser litigado, ele precisa ser compreendido."
+    </p>
+  `;
+}
+
+function visualizarContrato() {
+  const preview = document.getElementById('preview-contrato');
+  const conteudo = document.getElementById('contrato-conteudo');
+  conteudo.innerHTML = gerarContratoHTML();
+  preview.style.display = 'block';
+  preview.scrollIntoView({ behavior: 'smooth' });
+}
+
+function baixarContratoPDF() {
+  const conteudo = gerarContratoHTML();
+  const janela = window.open('', '_blank');
+  janela.document.write(`
+    <html><head><title>Contrato — Diagnóstico Estratégico</title>
+    <style>
+      body { font-family: Georgia, serif; padding: 2cm; font-size: 11pt; line-height: 1.6; color: #111; max-width: 800px; margin: auto; }
+      h1 { font-size: 1.4rem; text-align: center; }
+      table { width: 100%; border-collapse: collapse; }
+      td { padding: 0.4rem; }
+      ul { padding-left: 1.5rem; }
+    </style></head><body>${conteudo}</body></html>
+  `);
+  janela.document.close();
+  setTimeout(() => janela.print(), 500);
+}
+
+function imprimirContrato() {
+  baixarContratoPDF();
+}
+
+// ═══════════════════════════════════════════════════════════════
+// PAGAMENTOS
+// ═══════════════════════════════════════════════════════════════
+let pagCount = 0;
+function adicionarPagamento() {
+  pagCount++;
+  const id = pagCount;
+  const container = document.getElementById('pagamentos-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Pagamento #${id}</h3>
+    <div class="row">
+      <div><label>Data</label><input type="date" data-field="pagamento.${id}.data"></div>
+      <div><label>Fase</label><select data-field="pagamento.${id}.fase"><option value="">—</option><option>Fase I</option><option>Fase III</option><option>Fase V</option></select></div>
+    </div>
+    <label>Valor Bruto (R$)</label>
+    <input type="number" step="0.01" data-field="pagamento.${id}.bruto" onchange="recalcularPagamento(${id})">
+    <div class="row">
+      <div><label>Retenção INSS (R$)</label><input type="text" id="inss-${id}" readonly></div>
+      <div><label>Retenção ISS (R$)</label><input type="text" id="iss-${id}" readonly></div>
+      <div><label>Valor Líquido (R$)</label><input type="text" id="liquido-${id}" readonly></div>
+    </div>
+    <div class="row">
+      <div><label>Forma</label><select data-field="pagamento.${id}.forma"><option value="">—</option><option>Dinheiro</option><option>PIX</option><option>Transferência</option></select></div>
+      <div><label>RPA emitido?</label><select data-field="pagamento.${id}.rpa"><option value="">—</option><option>Sim</option><option>Não</option></select></div>
+      <div><label>Nº do RPA</label><input type="text" data-field="pagamento.${id}.numeroRPA"></div>
+    </div>
+    <label>Observações</label><textarea data-field="pagamento.${id}.obs"></textarea>
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+  setTimeout(() => recalcularPagamento(id), 100);
+}
+
+function recalcularPagamento(id) {
+  const dados = carregarDados();
+  const bruto = parseFloat(dados[`pagamento.${id}.bruto`]) || 0;
+  const inssPct = parseFloat(dados['pagamento.aliquota.inss']) || 0;
+  const issPct = parseFloat(dados['pagamento.aliquota.iss']) || 0;
+  const inss = bruto * (inssPct / 100);
+  const iss = bruto * (issPct / 100);
+  const liquido = bruto - inss - iss;
+  const inssEl = document.getElementById(`inss-${id}`);
+  const issEl = document.getElementById(`iss-${id}`);
+  const liqEl = document.getElementById(`liquido-${id}`);
+  if (inssEl) inssEl.value = 'R$ ' + inss.toFixed(2);
+  if (issEl) issEl.value = 'R$ ' + iss.toFixed(2);
+  if (liqEl) liqEl.value = 'R$ ' + liquido.toFixed(2);
+}
+
+function atualizarConsolidado() {
+  const dados = carregarDados();
+  let totalBruto = 0, totalINSS = 0, totalISS = 0, totalLiquido = 0;
+  const inssPct = parseFloat(dados['pagamento.aliquota.inss']) || 0;
+  const issPct = parseFloat(dados['pagamento.aliquota.iss']) || 0;
+
+  for (let i = 1; i <= pagCount; i++) {
+    const bruto = parseFloat(dados[`pagamento.${i}.bruto`]) || 0;
+    if (bruto > 0) {
+      totalBruto += bruto;
+      totalINSS += bruto * (inssPct / 100);
+      totalISS += bruto * (issPct / 100);
+    }
+  }
+  totalLiquido = totalBruto - totalINSS - totalISS;
+
+  const el = document.getElementById('pagamentos-consolidado');
+  if (!el) return;
+  el.innerHTML = `
+    <table>
+      <tr><th>Total Bruto</th><th>Total INSS</th><th>Total ISS</th><th>Total Líquido</th></tr>
+      <tr>
+        <td>R$ ${totalBruto.toFixed(2)}</td>
+        <td>R$ ${totalINSS.toFixed(2)}</td>
+        <td>R$ ${totalISS.toFixed(2)}</td>
+        <td><strong>R$ ${totalLiquido.toFixed(2)}</strong></td>
+      </tr>
+    </table>
+  `;
+}
+
+function exportarPagamentosCSV() {
+  const dados = carregarDados();
+  let csv = 'Data;Fase;Bruto;Forma;RPA;Nº RPA\n';
+  for (let i = 1; i <= pagCount; i++) {
+    if (dados[`pagamento.${i}.bruto`]) {
+      csv += `${dados[`pagamento.${i}.data`] || ''};${dados[`pagamento.${i}.fase`] || ''};${dados[`pagamento.${i}.bruto`] || ''};${dados[`pagamento.${i}.forma`] || ''};${dados[`pagamento.${i}.rpa`] || ''};${dados[`pagamento.${i}.numeroRPA`] || ''}\n`;
+    }
+  }
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'pagamentos-lss.csv';
+  a.click();
+}
+
+// ═══════════════════════════════════════════════════════════════
+// ASSINATURA
+// ═══════════════════════════════════════════════════════════════
+let assCount = 0;
+function adicionarAssinatura() {
+  assCount++;
+  const id = assCount;
+  const container = document.getElementById('assinaturas-container');
+  const div = document.createElement('div');
+  div.className = 'card';
+  div.innerHTML = `
+    <h3>Documento #${id}</h3>
+    <label>Nome do Documento</label><input type="text" data-field="assinatura.${id}.documento">
+    <label>Link gov.br</label><input type="text" data-field="assinatura.${id}.link" placeholder="https://assinatura.gov.br/...">
+    <div class="row">
+      <div><label>Data de Envio</label><input type="date" data-field="assinatura.${id}.dataEnvio"></div>
+      <div><label>Data de Assinatura</label><input type="date" data-field="assinatura.${id}.dataAssinatura"></div>
+    </div>
+    <label>Status</label>
+    <select data-field="assinatura.${id}.status">
+      <option value="">—</option><option>📝 Rascunho</option><option>📤 Enviado</option><option>✅ Assinado</option><option>📦 Arquivado</option>
+    </select>
+    <label>Hash SHA-256</label><input type="text" data-field="assinatura.${id}.hash" placeholder="Gerado após upload do PDF assinado">
+    <button class="btn btn-outline btn-sm" style="margin-top:0.8rem" onclick="removerBloco(this)">Remover</button>
+  `;
+  container.appendChild(div);
+  div.querySelectorAll('[data-field]').forEach(bindAutoSave);
+  atualizarStatus('alterado');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// STATUS DOS FORMULÁRIOS
+// ═══════════════════════════════════════════════════════════════
+function atualizarStatusFormularios() {
+  const dados = carregarDados();
+  const grupos = {
+    'Intake': 'intake.', 'Protocolo': 'protocolo.', 'Inventário': 'inventario.',
+    'Matriz': 'matriz.', 'Contradições': 'contradicoes.', 'Preservação': 'preservacao.',
+    'Testemunhas': 'testemunhas.', 'Lacunas': 'lacunas.', 'Executive': 'executive.',
+    'Counsel': 'counsel.', 'Contrato': 'contrato.', 'Pagamentos': 'pagamento.', 'Assinatura': 'assinatura.'
+  };
+  const container = document.getElementById('status-formularios');
+  if (!container) return;
+  let html = '<table><tr><th>Formulário</th><th>Status</th></tr>';
+  for (const [nome, prefixo] of Object.entries(grupos)) {
+    const preenchidos = Object.keys(dados).filter(k => k.startsWith(prefixo) && dados[k]).length;
+    html += `<tr><td>${nome}</td><td>${preenchidos > 0 ? '✅ ' + preenchidos + ' campos' : '⏳ vazio'}</td></tr>`;
+  }
+  html += '</table>';
+  container.innerHTML = html;
+}
+
+function atualizarResumoFinanceiro() {
+  const dados = carregarDados();
+  const el = document.getElementById('resumo-financeiro');
+  if (!el) return;
+  let total = 0;
+  for (let i = 1; i <= pagCount; i++) {
+    total += parseFloat(dados[`pagamento.${i}.bruto`]) || 0;
+  }
+  el.innerHTML = `<p><strong>Total recebido:</strong> R$ ${total.toFixed(2)}</p>`;
+}
+
+// ═══════════════════════════════════════════════════════════════
+// EXPORTAR / IMPORTAR / LIMPAR
+// ═══════════════════════════════════════════════════════════════
+function exportarJSON() {
+  const dados = carregarDados();
+  const blob = new Blob([JSON.stringify(dados, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  const nome = dados['caso.nome'] || 'lss';
+  a.download = `${nome.replace(/\s+/g,'-').toLowerCase()}-${new Date().toISOString().slice(0,10)}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+  atualizarStatus('salvo');
+}
+
+function importarJSON(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    try {
+      const dados = JSON.parse(e.target.result);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(dados));
+      location.reload();
+    } catch (err) {
+      alert('Erro ao importar JSON: ' + err.message);
+    }
+  };
+  reader.readAsText(file);
+}
+
+function limparTudo() {
+  if (confirm('Tem certeza? Todos os dados serão apagados.')) {
+    localStorage.removeItem(STORAGE_KEY);
+    location.reload();
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// SINCRONIZAR NUVEM
+// ═══════════════════════════════════════════════════════════════
+async function sincronizarNuvem() {
+  const dados = carregarDados();
+  const nome = (dados['caso.nome'] || 'lss').replace(/\s+/g,'-').toLowerCase();
+  const key = `${nome}-${new Date().toISOString().slice(0,10)}.json`;
+
+  const WORKER_URL = 'https://SEU-WORKER.workers.dev';
+  const AUTH_TOKEN = 'SEU_TOKEN_SECRETO';
+
+  if (WORKER_URL.includes('SEU-WORKER')) {
+    alert('Configure o WORKER_URL e AUTH_TOKEN no código.\n\nEnquanto isso, use "Exportar JSON" e faça upload manual no Cloudflare R2.');
+    return;
+  }
+
+  try {
+    atualizarStatus('alterado');
+    const resp = await fetch(`${WORKER_URL}/upload/${key}`, {
+      method: 'PUT',
+      headers: { 'Authorization': `Bearer ${AUTH_TOKEN}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify(dados, null, 2)
+    });
+    if (resp.ok) { atualizarStatus('salvo'); alert('✓ Sincronizado: ' + key); }
+    else { alert('Erro: ' + resp.status); }
+  } catch (err) {
+    alert('Erro de conexão: ' + err.message);
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// INICIALIZAÇÃO
+// ═══════════════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  atualizarStatusFormularios();
+  atualizarResumoFinanceiro();
+  atualizarStatus('salvo');
+});
+
+setInterval(() => {
+  atualizarStatusFormularios();
+  atualizarResumoFinanceiro();
+}, 3000);
+</script>
+
+</body>
+</html>
