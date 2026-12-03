@@ -1,0 +1,78 @@
+pasta,arquivo,tipo,bytes,data_do_arquivo,sha256,natureza,situacao
+01-Contratos-e-Propostas/Fase-I,CONTRATO_PADRAO_Edifício_Condessa.docx,docx,10807,2026-11-03,d66b4e681bd366b3c948e84d6f1b221e365727013d2b26d5f72c7e7dd9409bf8,contrato_interno_do_escritorio,recebido_hash_conferido
+01-Contratos-e-Propostas/Fase-I,Diagnóstico_Estratégico___Edifício_Condessa.pdf,pdf,352747,2026-11-03,b0a854188e5f7d29b47cf3c140994f8a492d37f599217f832fb4c783b45c7a3f,contrato_interno_do_escritorio,recebido_hash_conferido
+01-Contratos-e-Propostas/Fase-II,contrato_edicifio_condessa_segunda_etapa_com_anexos.pdf,pdf,468489,2026-11-10,a1821eaba9c4b993cfdbcd25b38bdd19ccafd459e7258ff824502ac3547edcf9,contrato_interno_do_escritorio,recebido_hash_conferido
+01-Contratos-e-Propostas/Fase-II,Contrato_Fase_II_Edificio_Condessa_REVISAO_FINAL.docx,docx,64408,2026-11-17,68bab31d5e1868d85355ae010a8926f97ce6f1b0bc47225e5803962d55ac83f9,contrato_interno_do_escritorio,recebido_hash_conferido
+01-Contratos-e-Propostas/Fase-II,Contrato_Fase_II_Edificio_Condessa_REVISAO_FINAL.pdf,pdf,445872,2026-11-17,59bcf63bc6c455b3a65bdd21587a73ed46e137d923288647ce3211d596bcb740,contrato_interno_do_escritorio,recebido_hash_conferido
+02-Apresentacoes-e-Material-Comercial,Apresentacao_Completa_Edificio_Condessa.pdf,pdf,1024432,2026-11-03,428b0a300ec8afbdf884da800864c7daf936ab6cfe8c07cc965a8b1ac6300dff,material_comercial_interno,recebido_hash_conferido
+02-Apresentacoes-e-Material-Comercial,Apresentacao_Diagnostico_Edificio_Condessa.pdf,pdf,152909,2026-11-03,f305585656f9faeb3bd666d1bf19e793773bdf938307ad62b727518a43612dd8,material_comercial_interno,recebido_hash_conferido
+02-Apresentacoes-e-Material-Comercial,LSS_Book_Digital.pdf,pdf,2356825,2026-11-03,392c9d166e23e88ab196f291b44a327d00a6ad5864febfcbc7b53a30ffe26252,material_comercial_interno,recebido_hash_conferido
+03-Reunioes-e-Roteiros,condessa_reuniao.odt,odt,36491,2026-11-03,6a1658e03f67f13dea9fa5074ff470e6b1b30b4f3aad02f95eefd4e5433a34f7,roteiro_ou_gravacao_de_reuniao_interna,recebido_hash_conferido
+03-Reunioes-e-Roteiros,condessa_reuniao.pdf,pdf,181401,2026-11-03,d9bf2506314c4095e880866f22feac6bdf590ef508f17ea8976b5e0e37cf8776,roteiro_ou_gravacao_de_reuniao_interna,recebido_hash_conferido
+03-Reunioes-e-Roteiros,reuniao-de-validacao-edificio-condessa-2026-10-27T14-26-12-895Z.webm,webm,95875,2026-11-04,c38ed14ffe29caaa272cae796fbf5f449ef9184aba6d74ff4daaebab1f783c58,roteiro_ou_gravacao_de_reuniao_interna,recebido_hash_conferido
+03-Reunioes-e-Roteiros,reuniao-de-validacao-edificio-condessa-2026-10-27T14-41-34-373Z.webm,webm,234157,2026-11-04,d8cd2760d168cf4763994565683bcd3ccb8ebcdf5e63b3cc25b155bff7d8c82b,roteiro_ou_gravacao_de_reuniao_interna,recebido_hash_conferido
+04-Evidencias-do-Caso/2 - RELATOS  RECLAMAÇÕES MORADORES,21 relato.pdf,pdf,104040,2026-09-08,e0c0a227bc148abedd3e4feead09365a9d0bb7d2c2904c954f99a626d6a0929b,documento_particular_ou_relato,nao_recebido
+04-Evidencias-do-Caso/2 - RELATOS  RECLAMAÇÕES MORADORES,80 - relato 07set26.pdf,pdf,192978,2026-09-08,a50bb653296d70642d037ea5b43bbd2b2c0f4a9003c0d7109d7cf9b6d3a4f528,documento_particular_ou_relato,nao_recebido
+04-Evidencias-do-Caso/2 - RELATOS  RECLAMAÇÕES MORADORES,84 relato - dia 07set26.pdf,pdf,135868,2026-09-09,87be2ed6586f70c00b1801a69c9d22d4d6b5d94282e447633c98538acd3b199e,documento_particular_ou_relato,nao_recebido
+04-Evidencias-do-Caso/28ago26 - confusão com apto. 23,WhatsApp Video 2026-09-08 at 11.21.08 (1).mp4,mp4,4986079,2026-09-08,19cc5caac3070baf81454ea8acff4641783e993ad645b900c5cc3eebacec19d8,midia,nao_recebido
+04-Evidencias-do-Caso/28ago26 - confusão com apto. 23,WhatsApp Video 2026-09-08 at 11.21.08 (2).mp4,mp4,2403761,2026-09-08,e1853f0b366e7833b5625b84ee5bd58655686cd17c1ab339009105844e231e43,midia,nao_recebido
+04-Evidencias-do-Caso/28ago26 - confusão com apto. 23,WhatsApp Video 2026-09-08 at 11.21.08.mp4,mp4,5542965,2026-09-08,923d5bfbac4d27a47859a6b32ea6d5bc32dca763922adde24c0eb16baaef2739,midia,nao_recebido
+04-Evidencias-do-Caso/ABAIXO ASSINADO MORADORES,ABAIXO ASSINADO MORADORES.pdf,pdf,1104117,2026-06-09,0e89a7a98b9ce5829ba013c12e059ff736b7b54b4ac485528cc6ba793d416060,documento_particular_ou_relato,recebido_hash_conferido
+04-Evidencias-do-Caso/ADVERTENCIAS e MULTA,01set2026 - advertencia.pdf,pdf,51368,2026-09-01,020b368652cbc338d62621253cdd790c5fa94de3972a2e4437eb02570a75cac1,documento_condominial,recebido_hash_conferido
+04-Evidencias-do-Caso/ADVERTENCIAS e MULTA,01set2026.pdf,pdf,51368,2026-09-08,44f6dcffa6e1443d03f2d9f9c2808d10a6bf66b2be35e74c5f1d54eb9cb48edb,documento_condominial,recebido_hash_conferido
+04-Evidencias-do-Caso/ADVERTENCIAS e MULTA,07set26 - boleto.pdf,pdf,343393,2026-09-08,9cb419a5a7d963293bde9cecbad6bbc04db2359f6051a9c95b4463a9e28c19d1,documento_condominial,recebido_hash_conferido
+04-Evidencias-do-Caso/ADVERTENCIAS e MULTA,07set26 - multa.pdf,pdf,58947,2026-09-08,0bd39bc143579e64bf07b46bd9ba7b23e217fcb6674ef9f6f1b4bdd6505c7f64,documento_condominial,recebido_hash_conferido
+04-Evidencias-do-Caso/ADVERTENCIAS e MULTA,07set26 - recebimento multa_000076.pdf,pdf,59696,2026-09-21,755e5b85c8f28aa7d3badefe61ffdb7b8606951645196c58c173076c5043f8f6,documento_condominial,recebido_hash_conferido
+04-Evidencias-do-Caso/Ameaça Leandro - LSR,25ago2026.mp4,mp4,265243,2026-08-25,5b5d5b292fa12189fadf4071cedcc2bff6328f839f8269b90667ff5de3f5d0f3,midia,recebido_hash_conferido
+04-Evidencias-do-Caso/Ameaça Leandro - LSR,boletim leandro.pdf,pdf,125415,2026-06-05,868fbae6977ea15945061beb65aefafc61773a5878d686c006a1bd3958b6947b,documento_oficial_boletim_de_ocorrencia,recebido_hash_conferido
+04-Evidencias-do-Caso/Ameaça Leandro - LSR,WhatsApp Audio 2026-06-01 at 11.06.10.mp4,mp4,955871,2026-06-01,ffa4488f825090cd3993bf09933714b8afbb489dbbd5a2bb0977606d8e16f2b3,midia,recebido_hash_conferido
+04-Evidencias-do-Caso/Ameaça Leandro - LSR,WhatsApp Video 2026-06-01 at 10.03.13.mp4,mp4,16485021,2026-06-01,19b6090219168faaf3c9303cb531afc06e6162b18ac18339815ce199cfcc172d,midia,recebido_hash_conferido
+04-Evidencias-do-Caso/Ameaça Leandro - LSR,WhatsApp Video 2026-06-01 at 13.13.14.mp4,mp4,2764894,2026-06-01,ff182e8e7c121992c207ee2c9ff82328638988744c0ef4b7d4eb567e77831dca,midia,recebido_hash_conferido
+04-Evidencias-do-Caso/BRIGA COM APTO 21 NA RUA,WhatsApp Video 2026-09-15 at 11.09.00.mp4,mp4,12311932,2026-09-15,62752f91c20171134d707830394aa2ae57bd5e28841faece39d066ae592f0fb9,midia,nao_recebido
+04-Evidencias-do-Caso/Matricula-do-imovel,71_-_matricula.pdf,pdf,614362,2026-11-03,496b9382dfcf48d389699ef9951c9bf6d2bb18908f12af5a585fa6851ad42127,documento_oficial_matricula,recebido_hash_conferido
+04-Evidencias-do-Caso/OUTROS BOLETINS,BOLETIM FABRICIO -PORTEIRO.pdf,pdf,817439,2026-06-09,e630cdb20182650ef10549badac8f7422193e23204765ae2c3c1ca0d3d2dd2d0,documento_oficial_boletim_de_ocorrencia,recebido_hash_conferido
+04-Evidencias-do-Caso/OUTROS BOLETINS,BOLETIM SEVERINO - SINDICO.pdf,pdf,639369,2026-06-09,baf59fd36ab7ed44ab3940ecb6293bff5919fa679e5441cc973b1ee5a15bbbe9,documento_oficial_boletim_de_ocorrencia,recebido_hash_conferido
+04-Evidencias-do-Caso/OUTROS BOLETINS,BoletimOcorrencia 21.pdf,pdf,126141,2026-08-31,ea883c689e3bd95e46d1a5e0e754c2843a6ee3b53701078e941ea6eba61c6182,documento_oficial_boletim_de_ocorrencia,recebido_hash_conferido
+04-Evidencias-do-Caso/OUTROS BOLETINS,boletins moradores.pdf,pdf,1957520,2026-09-15,c3174fd20571d790db7ffd6634e74e0dfb9125c86c10bfe904abbc5cd78a9e43,documento_oficial_boletim_de_ocorrencia,recebido_hash_conferido
+04-Evidencias-do-Caso/VALTENIZ - ZELADOR,1 - PROCESSO LESAO - 1516681-110.2026.8.26.0050.pdf,pdf,2419155,2026-06-09,8f4d2a32d50ea8172381372c5b80148250293e9f83ac5681a29505becd2e69aa,documento_oficial_processo,recebido_hash_conferido
+04-Evidencias-do-Caso/VALTENIZ - ZELADOR,TESTEMUNHAS VALTENIS - ZELADOR.pdf,pdf,191506,2026-06-09,e4c814da626f5190931e0c79f3f53b4cae17d04651f01d70b3eec55c9b59e0c5,documento_particular_ou_relato,recebido_hash_conferido
+04-Evidencias-do-Caso/VALTENIZ - ZELADOR,WhatsApp Image 2026-06-01 at 14.39.42 (1).jpeg,jpeg,140141,2026-06-01,b78678760e2f9bd8d19e135a17ef5ae35f76c08c8c23d7347f544e2bca018d45,midia,recebido_hash_conferido
+04-Evidencias-do-Caso/VALTENIZ - ZELADOR,WhatsApp Image 2026-06-01 at 14.39.42.jpeg,jpeg,121903,2026-06-01,db531bb55ea1ace36fdb025dd3d0d95d7ee6fc2490e46f230ea7d9b1e65331d8,midia,recebido_hash_conferido
+04-Evidencias-do-Caso/VALTENIZ - ZELADOR,WhatsApp Image 2026-06-01 at 15.00.52 (1).jpeg,jpeg,176748,2026-06-01,6672b5caa5cddc6d472daabb926e2304d1a8708961aa745878f6736438b0d987,midia,recebido_hash_conferido
+04-Evidencias-do-Caso/VALTENIZ - ZELADOR,WhatsApp Image 2026-06-01 at 15.00.52.jpeg,jpeg,106246,2026-06-01,0c135dbc81ed4b84f2accfdb0ebfefe10985771082e6dd8c0c133dee1448a06e,midia,recebido_hash_conferido
+05-Acervo-CFTV-Planilha-e-Plano,C_PLANILHA_INDEXACAO_186_VIDEOS.csv,csv,23148,2026-11-03,7f6636d658cee2bce721bbda7e96c768a4afedd5295aa48eefefb042a603b342,planilha_interna_de_indexacao,recebido_hash_conferido
+05-Acervo-CFTV-Planilha-e-Plano,D_PLANO_VISUALIZACAO_186_VIDEOS.md,md,5257,2026-11-03,835385a2a250267e1b317fb2a0c6694100780f5619b5a080b3ccea5b8e101b98,planilha_interna_de_indexacao,recebido_hash_conferido
+06-Conversas-com-IA/ChatGPT,ChatGPT-edificio_condessa_case-20261116-1840.pdf,pdf,7705389,2026-11-17,e33b7f5b172cf399ab5b8eee96dfb9953a5c8634a18a48f305cd6d962480aa56,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/DeepSeek,caso_condessa_3_-_DeepSeek.pdf,pdf,13705033,2026-11-03,8a9e9953f67b9ca2c38056c15a5005e8dc8b4e864e84e99c992291adbf6ae213,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/DeepSeek,casopredio_do_louco_-_DeepSeek_part1.pdf,pdf,44979794,2026-09-26,129c052e5aeff504906eb0378c8dc66c3f44b3eb8f5504099a225f4de3c97a11,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/DeepSeek,Continuando_caso_Condessa_-_DeepSeek_2.pdf,pdf,9906428,2026-11-03,7cfb233769d9d4c85e38340e021521255208cbb9e542ebee7b3f902f5cb02858,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/DeepSeek,Continuando_caso_Condessa_-_DeepSeek_relatorio_1.pdf,pdf,1493720,2026-09-26,810eb0f7badb18d02c97fc4ce5865d1133efec7e73195aeb62c81e444e1a2555,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/Notas-txt,ARQUIVOS_CRIADOS_REFERENCIA.txt,txt,26550,2026-11-03,82cf8ff05b406ccc4f9d23c2b1803cd9653a0f3a3ac25a4f68a521a4f3d3baec,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/Notas-txt,caso_predio_doloucom_detalhe_finais.txt,txt,72020,2026-09-16,6821dad9f1984cad08125dbb68cd3603bd298025101c1372142432f2d4534d59,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/Notas-txt,casolouco_do_predio_final.txt,txt,441500,2026-11-03,e0078de4f71d08a299ff02fa1535ca7f94c0e7203969cade68a297db2ff00dcf,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/Notas-txt,casopredio_e_louco.txt,txt,17340,2026-09-14,4b4b874154f162c43c4f0934155b09f519ebd6f58274dd8e74ad6fad6b9c985a,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/Notas-txt,discussaoia_conultria_caso_predio.txt,txt,52122,2026-09-16,237aa8dbbf7561b5e9a3e14297605a48151a768c26b93b74f1446084cf6d6cd8,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/Notas-txt,prediodolouco_organizaco_de_ideias_1.txt,txt,59052,2026-09-26,88f9a7d2fe56e2441e07695acec94ddd1bb903751e974d88966eea3af28684d0,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+06-Conversas-com-IA/Notas-txt,siteprediodoloucocomaba_pagamento.txt,txt,60524,2026-11-03,af6ffc5e1f255efc9f3cfac85e8163fed205ed14b8b449a92b19fecd9fe2e67e,conversa_com_IA_nao_e_fonte,recebido_hash_conferido
+07-Metodo-Herclestein,metodowigmore_para_metodo_herclstein.txt,txt,7664,2026-11-11,cc48f560a5bccbaf4f0bb690f45b9ec7914d7aaeae34fd987f09f67b08ce6e9f,material_de_metodo_nao_e_fonte,recebido_hash_conferido
+07-Metodo-Herclestein,versao_4_0_metodo_herclestein.txt,txt,20381,2026-11-11,d7e666ad1d848a5791989b854c231d6500e0af65cebf4d142a72043844fe0295,material_de_metodo_nao_e_fonte,recebido_hash_conferido
+08-Midias-e-Imagens-Avulsas,Screenshot_20261113-183348.png,png,221627,2026-11-14,97308d847476a3061bedd535f92bbc5fbcec582b11a1e1f2c2ea77ff8d9ad711,midia_avulsa_nao_analisada,recebido_hash_conferido
+08-Midias-e-Imagens-Avulsas,WhatsApp_Video_2026-10-27_at_13_32_37.mp4,mp4,12243997,2026-11-04,510bf2f31884d60e2cf433d8411dcbe3efb3a33a8288b416aea2c092c6a130ef,midia_avulsa_nao_analisada,recebido_hash_conferido
+09-Plataforma-e-Sites-(separado),edificio-condessa-2026-09-26.json,json,114422,2026-09-26,8d78851212e731b7bb46e5100f5f5eb89d6a6ad0a11a7dddb5e4e80634e94271,plataforma_nao_e_fonte,recebido_hash_conferido
+09-Plataforma-e-Sites-(separado),edificio-condessa-2026-09-27.json,json,38,2026-11-03,e15dc7636fe53c4d7965bc60c6d183beade78eafe996ffc1a8d1aa6cc1840ebd,plataforma_nao_e_fonte,recebido_hash_conferido
+09-Plataforma-e-Sites-(separado),indesxatualizado270926.html,html,101988,2026-09-27,c084a17a7db71c5c45f260acb99b1d33fd5f6589e5d0ebcc6bf3d1357bbbb71a,plataforma_nao_e_fonte,recebido_hash_conferido
+09-Plataforma-e-Sites-(separado),index.html,html,108125,2026-09-28,9edecae0e16ff70ea58c459cabcf04a6551b0443d40ec3d396d9e621071f4916,plataforma_nao_e_fonte,recebido_hash_conferido
+09-Plataforma-e-Sites-(separado),indexatualizado.html,html,114230,2026-09-27,a64af93c8d6e59b5e08db732f428afd52e73957346f59e65ea1373eded6c1aab,plataforma_nao_e_fonte,recebido_hash_conferido
+09-Plataforma-e-Sites-(separado),painel_reuniao_validacao_condessa.html,html,34728,2026-11-03,7a450aa1172083eccaf15a5e0ef8e5d847600db05b5b53adc6801ee0539fec49,plataforma_nao_e_fonte,recebido_hash_conferido
+09-Plataforma-e-Sites-(separado),sitecompletocompdf.html,html,70165,2026-09-16,bcfdd430a235519699a0346de2bbf8b856f67bfa9aa3216004e1c120044352ba,plataforma_nao_e_fonte,recebido_hash_conferido
+09-Plataforma-e-Sites-(separado),sitecompletoprediodoouco.html,html,42285,2026-09-16,17b88043cb50491ff910bcf81bcf5be43d509fec8e3328f82b6ce5d94693b816,plataforma_nao_e_fonte,recebido_hash_conferido
+"(duplicata, não copiada)",ChatGPT-edificio_condessa_case-20261116-1840_1.pdf,pdf,,,igual a: ChatGPT-edificio_condessa_case-20261116-1840.pdf,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",Continuando_caso_Condessa_-_DeepSeek_relatorio_1_1.pdf,pdf,,,igual a: Continuando_caso_Condessa_-_DeepSeek_relatorio_1.pdf,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",Contrato_Fase_II_Edificio_Condessa_REVISAO_FINAL_1.docx,docx,,,igual a: Contrato_Fase_II_Edificio_Condessa_REVISAO_FINAL.docx,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",Contrato_Fase_II_Edificio_Condessa_REVISAO_FINAL_1.pdf,pdf,,,igual a: Contrato_Fase_II_Edificio_Condessa_REVISAO_FINAL.pdf,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",Diagnóstico_Estratégico___Edifício_Condessa__1_.pdf,pdf,,,igual a: Diagnóstico_Estratégico___Edifício_Condessa.pdf,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",caso_predio_doloucom_detalhe_finais_1.txt,txt,,,igual a: caso_predio_doloucom_detalhe_finais.txt,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",casopredio_do_louco_-_DeepSeek_part1_1.pdf,pdf,,,igual a: casopredio_do_louco_-_DeepSeek_part1.pdf,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",discussaoia_conultria_caso_predio_1.txt,txt,,,igual a: discussaoia_conultria_caso_predio.txt,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",edificio-condessa-2026-09-26_1.json,json,,,igual a: edificio-condessa-2026-09-26.json,duplicata,duplicata_nao_copiada
+"(duplicata, não copiada)",prediodolouco_organizaco_de_ideias_1_1.txt,txt,,,igual a: prediodolouco_organizaco_de_ideias_1.txt,duplicata,duplicata_nao_copiada
