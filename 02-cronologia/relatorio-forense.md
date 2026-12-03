@@ -336,12 +336,10 @@ Análise de mídias (nov/2026), transcrita da seção 5 da análise de verifica�
 - Texto confirmado: apoio a medidas, inclusive eventual ação de exclusão de condômino antissocial (unidade 71), datado de 02/06/2026.
 - Assinaturas de Zeferino, Paulo, Márcio e André, além de Yuri, Amaury, Cleonice, Myrella e Wesley. Assinar não significa disposição para depor.
 
-## 12. Pagamentos e contratos
+## 12. Contratos
 
-Resumo. O detalhamento e as divergências estão em `02-cronologia/pagamentos.md`.
-
-- **Fase I (contrato 1, pago):** R$ 1.200,00. Proposta de 15/09/2026, RPA nº 5 de 18/09 (líquido R$ 1.068,00, após INSS de R$ 132,00), diagnóstico assinado digitalmente pelo condomínio em 30/09/2026.
-- **Fase II (contrato 2, minuta, não contratado):** R$ 10.000,00, em três módulos (II-A R$ 4.000; II-B.1 R$ 2.000; II-B.2 R$ 4.000). Pagamento integral na assinatura. Campos de CNPJ, CPF, endereço e plataforma em branco. O Anexo II cita "aproximadamente 3 GB", contra cerca de 145 MB recebidos.
+- **Fase I:** contrato de consultoria factual e documental, assinado digitalmente pelo condomínio em 30/09/2026. Escopo: diagnóstico factual e documental com Dossiê Estratégico e Briefing Executivo, sem juízo jurídico. Valores e comprovantes ficam no back office.
+- **Fase II:** minuta revisada, ainda não assinada. Três módulos (arquitetura probatória, diagnóstico documental de providências policiais e acompanhamento institucional), com limites de visitas e peças. Não há pagamento nem início de execução.
 
 ## 13. Divergências e correções registradas
 
@@ -354,11 +352,9 @@ Itens corrigidos pelo próprio trabalho de verificação (ver Anexo A, seção 2
 ## 14. Anexos
 
 - **Anexo A:** análise de verificação de fontes, integral (`02-cronologia/analise-verificacao-fontes.md`).
-- **Anexo B:** pagamentos e valores (`02-cronologia/pagamentos.md`).
-- **Anexo C:** inventário de 77 registros com hash (`02-cronologia/inventario-fontes.csv`).
-- **Anexo D:** documentos faltantes (`02-cronologia/documentos-faltantes.md`).
-- **Anexo E:** transcrição integral das conversas com IA (`02-cronologia/conversas-ia-transcricao/`), somente para análise.
-- **Anexo F:** conversa com o síndico, texto integral (`05-relatos-e-testemunhas/2026-11-29-whatsapp-sindico-conversa.md`).
+- **Anexo B:** inventário de 77 registros com hash (`02-cronologia/inventario-fontes.csv`).
+- **Anexo C:** documentos faltantes (`02-cronologia/documentos-faltantes.md`).
+- **Anexo D:** conversa com o síndico, texto integral (`05-relatos-e-testemunhas/2026-11-29-whatsapp-sindico-conversa.md`).
 
 ---
 
@@ -429,31 +425,4 @@ Regra: o que está aqui veio de documento. O que é inferência está marcado co
 - **Áudios:** 01/06 (57 s) e 25/08 (16 s) não transcritos. O de 25/08 não tem evento correspondente.
 - **Câmeras:** há câmeras no térreo (Portaria, Corredor, Elevador serviço). Andares superiores não confirmados.
 
-
----
-
-## Anexo B — Pagamentos e valores (texto integral)
-
-# Pagamentos e valores (repositório privado)
-
-Registro de valores e pagamentos mencionados nos documentos e conversas. Fica fora de `dados-verificados.json`, porque o validador só aceita os prefixos do caso. Fonte de cada item indicada.
-
-## Relacionados ao condomínio e à multa
-- **Multa à unidade 71 (fatos de 07/09/2026):** 1/3 do salário mínimo vigente na Capital, por reincidência. Vencimento 10/09/2026, pagável conforme boleto. Fonte: `ADVERTENCIAS e MULTA/07set26 - multa.pdf` e `07set26 - boleto.pdf`.
-- **Penalidades progressivas (Cláusula 22ª do Regulamento):** 3ª infração 2/3 do salário mínimo; a partir da 4ª, 1 salário mínimo por infração. Fonte: `01set2026 - advertencia.pdf` e `07set26 - multa.pdf`.
-
-## Relacionados à consultoria (conversa com o síndico)
-- **Proposta de Consultoria Estratégica Inicial (Método Herclestein):** R$ 1.200 (reunião de 90 minutos). Enviada em 14/09/2026 e reenviada em 15/09/2026. Fonte: `05-relatos-e-testemunhas/2026-11-29-whatsapp-sindico-conversa.md`.
-- **Diagnóstico Estratégico, proposta assinada:** R$ 1.200,00, em dinheiro, mediante RPA emitido pelo cliente, com retenções de INSS e ISS na fonte. Condição comercial inaugural. Aceite digital do condomínio em 30/09/2026, às 14:47. Fonte: `Diagnóstico_Estrategico___Edificio_Condessa-assinado.pdf` (anexo recebido, não versionado).
-- **Recibo de pagamento a autônomo (RPA) nº 5:** data 18/09/2026. Serviço R$ 1.200,00. Desconto INSS R$ 132,00 (11%). IRRF R$ 0,00. Valor líquido R$ 1.068,00. Tomador: Condomínio Edifício Condessa de São Joaquim. Recibo com duas vias, assinado. Fonte: `comprovantes` (scan de 25/09/2026, não versionado).
-- **Contrato da Fase II:** minuta "Anexos sem Anexo II PRELIMINAR" enviada em 10/11/2026. O valor não consta nos documentos recebidos.
-
-## Divergências
-- O contrato prevê retenção de INSS **e** ISS. O RPA traz apenas INSS (R$ 132,00). Confirmar com o contador.
-- A proposta enviada ao síndico em 14/09 fala em "avaliação de risco (criminal e civil)" e "recomendações para próximos passos". O contrato assinado exclui consultoria jurídica, parecer e definição de tese. Esse ponto deve ser verificado com o advogado.
-
-## Pendências
-- Confirmar a data em que os R$ 1.200 foram pagos (o RPA é de 18/09, a proposta foi assinada em 30/09).
-- Localizar o valor do contrato da Fase II.
-- Os PDFs originais (contrato e comprovante) ficam fora do Git. Devem ser preservados no R2.
 
